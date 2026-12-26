@@ -1,23 +1,30 @@
 {
-  "generated_at": "2026-12-26T00:16:40+00:00",
+  "generated_at": "2026-12-26T06:17:45+00:00",
   "items": [
     {
-      "id": "HN-51052051",
+      "id": "32346b4cda5953c3",
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
       "domain": "freenet.org",
       "category": "Systems",
       "summary": "",
       "tags": [
-        "story"
+        "story",
+        "web"
       ],
       "published_at": "2026-12-25T18:01:56Z",
       "sources": [
         {
           "name": "HN",
-          "score": 616,
-          "comments": 198,
+          "score": 921,
+          "comments": 312,
           "thread_url": "https://news.ycombinator.com/item?id=51052051"
+        },
+        {
+          "name": "lobste.rs",
+          "score": 4,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/dxvhd8/freenet_1_0"
         }
       ]
     },
@@ -37,14 +44,14 @@
       "sources": [
         {
           "name": "HN",
-          "score": 559,
-          "comments": 183,
+          "score": 620,
+          "comments": 198,
           "thread_url": "https://news.ycombinator.com/item?id=51049398"
         },
         {
           "name": "lobste.rs",
-          "score": 29,
-          "comments": 9,
+          "score": 35,
+          "comments": 13,
           "thread_url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"
         }
       ]
@@ -63,8 +70,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 497,
-          "comments": 386,
+          "score": 550,
+          "comments": 447,
           "thread_url": "https://news.ycombinator.com/item?id=51050196"
         }
       ]
@@ -83,27 +90,23 @@
       "sources": [
         {
           "name": "HN",
-          "score": 268,
-          "comments": 101,
+          "score": 334,
+          "comments": 118,
           "thread_url": "https://news.ycombinator.com/item?id=51050669"
         }
       ]
     },
     {
-      "id": "d4ad5d6e220536c2",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "domain": "news.ycombinator.com",
+      "id": "c6b3322a3b819087",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "domain": "twitter.com",
       "category": "AI / ML",
-      "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89…",
+      "summary": "The controversy surrounding Anthropic's increasingly restrictive AI safeguards is heating up. A Stanford University researcher has accused Claude Opus of silently removing critical information from a scientific training dataset, allegedly…",
       "tags": [
         "AI",
-        "AI coding agents",
         "Anthropic",
-        "Best Practices",
-        "Claude",
         "Claude Opus",
-        "Development",
         "Fang Wu",
         "Featured",
         "Hardware",
@@ -112,140 +115,21 @@
         "Sonnet 5.6",
         "Stanford University",
         "Sticky",
-        "news",
         "story"
       ],
-      "published_at": "2026-12-23T12:12:00+00:00",
+      "published_at": "2026-12-25T16:54:23+00:00",
       "sources": [
         {
           "name": "HN",
-          "score": 241,
-          "comments": 162,
-          "thread_url": "https://news.ycombinator.com/item?id=51050528"
-        },
-        {
-          "name": "InfoQ",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+          "score": 303,
+          "comments": 187,
+          "thread_url": "https://news.ycombinator.com/item?id=51053188"
         },
         {
           "name": "Wccftech",
           "score": 0,
           "comments": 0,
           "thread_url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/"
-        },
-        {
-          "name": "Scientific American",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
-        }
-      ]
-    },
-    {
-      "id": "7403e23a287b4118",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "domain": "twitter.com",
-      "category": "AI / ML",
-      "summary": "Zeyi Yang / New York Times : Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit — As Apollo 8, returning from the moon, took a…",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T09:55:01+00:00",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 157,
-          "comments": 100,
-          "thread_url": "https://news.ycombinator.com/item?id=51053188"
-        },
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261225/p3#a261225p3"
-        }
-      ]
-    },
-    {
-      "id": "HN-51052794",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "domain": "typesafe.ai",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T19:15:02Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 136,
-          "comments": 75,
-          "thread_url": "https://news.ycombinator.com/item?id=51052794"
-        }
-      ]
-    },
-    {
-      "id": "HN-51049698",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "domain": "github.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T14:05:26Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 118,
-          "comments": 42,
-          "thread_url": "https://news.ycombinator.com/item?id=51049698"
-        }
-      ]
-    },
-    {
-      "id": "HN-51052301",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "domain": "austinhenley.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T18:26:27Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 107,
-          "comments": 56,
-          "thread_url": "https://news.ycombinator.com/item?id=51052301"
-        }
-      ]
-    },
-    {
-      "id": "HN-51047663",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "domain": "github.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T09:12:35Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 106,
-          "comments": 19,
-          "thread_url": "https://news.ycombinator.com/item?id=51047663"
         }
       ]
     },
@@ -263,9 +147,115 @@
       "sources": [
         {
           "name": "HN",
-          "score": 95,
-          "comments": 210,
+          "score": 295,
+          "comments": 505,
           "thread_url": "https://news.ycombinator.com/item?id=51053147"
+        }
+      ]
+    },
+    {
+      "id": "4e0334cbf4269077",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com",
+      "category": "AI / ML",
+      "summary": "New safeguards from Anthropic and OpenAI are frustrating scientists who rely on AI for research, raising questions about who gets to use the most powerful tools for scientific discovery",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 283,
+          "comments": 191,
+          "thread_url": "https://news.ycombinator.com/item?id=51050528"
+        },
+        {
+          "name": "Scientific American",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
+        }
+      ]
+    },
+    {
+      "id": "HN-51054158",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "domain": "highcaffeinecontent.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-25T21:29:57Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 212,
+          "comments": 201,
+          "thread_url": "https://news.ycombinator.com/item?id=51054158"
+        }
+      ]
+    },
+    {
+      "id": "HN-51047663",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "domain": "github.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-25T09:12:35Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 179,
+          "comments": 43,
+          "thread_url": "https://news.ycombinator.com/item?id=51047663"
+        }
+      ]
+    },
+    {
+      "id": "HN-51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "domain": "austinhenley.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-25T18:26:27Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 160,
+          "comments": 82,
+          "thread_url": "https://news.ycombinator.com/item?id=51052301"
+        }
+      ]
+    },
+    {
+      "id": "HN-51054983",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "domain": "lesswrong.com",
+      "category": "AI / ML",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-25T23:17:07Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 157,
+          "comments": 102,
+          "thread_url": "https://news.ycombinator.com/item?id=51054983"
         }
       ]
     },
@@ -286,8 +276,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 95,
-          "comments": 1,
+          "score": 155,
+          "comments": 15,
           "thread_url": "https://news.ycombinator.com/item?id=51052363"
         },
         {
@@ -299,42 +289,22 @@
       ]
     },
     {
-      "id": "HN-51053113",
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "id": "HN-51049698",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
       "domain": "github.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T19:50:33Z",
+      "published_at": "2026-12-25T14:05:26Z",
       "sources": [
         {
           "name": "HN",
-          "score": 93,
-          "comments": 10,
-          "thread_url": "https://news.ycombinator.com/item?id=51053113"
-        }
-      ]
-    },
-    {
-      "id": "HN-51054158",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "domain": "highcaffeinecontent.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T21:29:57Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 89,
-          "comments": 47,
-          "thread_url": "https://news.ycombinator.com/item?id=51054158"
+          "score": 154,
+          "comments": 55,
+          "thread_url": "https://news.ycombinator.com/item?id=51049698"
         }
       ]
     },
@@ -352,8 +322,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 88,
-          "comments": 49,
+          "score": 151,
+          "comments": 82,
           "thread_url": "https://news.ycombinator.com/item?id=51046184"
         }
       ]
@@ -372,8 +342,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 88,
-          "comments": 34,
+          "score": 151,
+          "comments": 80,
           "thread_url": "https://news.ycombinator.com/item?id=51053511"
         }
       ]
@@ -392,8 +362,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 87,
-          "comments": 29,
+          "score": 128,
+          "comments": 52,
           "thread_url": "https://news.ycombinator.com/item?id=51049767"
         }
       ]
@@ -412,49 +382,9 @@
       "sources": [
         {
           "name": "HN",
-          "score": 77,
-          "comments": 50,
+          "score": 124,
+          "comments": 77,
           "thread_url": "https://news.ycombinator.com/item?id=51053272"
-        }
-      ]
-    },
-    {
-      "id": "HN-51051252",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "domain": "rejigged.app",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T16:49:28Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 62,
-          "comments": 17,
-          "thread_url": "https://news.ycombinator.com/item?id=51051252"
-        }
-      ]
-    },
-    {
-      "id": "HN-51051890",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "domain": "github.com",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-25T17:48:18Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 59,
-          "comments": 7,
-          "thread_url": "https://news.ycombinator.com/item?id=51051890"
         }
       ]
     },
@@ -472,56 +402,81 @@
       "sources": [
         {
           "name": "HN",
-          "score": 58,
-          "comments": 11,
+          "score": 109,
+          "comments": 40,
           "thread_url": "https://news.ycombinator.com/item?id=51051998"
         }
       ]
     },
     {
-      "id": "HN-51048642",
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "domain": "teletext.mb21.co.uk",
+      "id": "HN-51051835",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "domain": "youtube.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T12:03:11Z",
+      "published_at": "2026-12-25T17:44:51Z",
       "sources": [
         {
           "name": "HN",
-          "score": 46,
+          "score": 95,
           "comments": 12,
-          "thread_url": "https://news.ycombinator.com/item?id=51048642"
+          "thread_url": "https://news.ycombinator.com/item?id=51051835"
         }
       ]
     },
     {
-      "id": "e1e925027ed89a99",
-      "title": "What makes a Quantum Programming Language?",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "domain": "abhamra.com",
+      "id": "HN-51055724",
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "domain": "dolphin-emu.org",
       "category": "Dev Tools",
       "summary": "",
       "tags": [
-        "programming",
         "story"
       ],
-      "published_at": "2026-12-25T11:32:22.434-06:00",
+      "published_at": "2026-12-26T00:37:41Z",
       "sources": [
         {
           "name": "HN",
-          "score": 37,
-          "comments": 8,
-          "thread_url": "https://news.ycombinator.com/item?id=51052017"
+          "score": 89,
+          "comments": 20,
+          "thread_url": "https://news.ycombinator.com/item?id=51055724"
+        }
+      ]
+    },
+    {
+      "id": "1f76b7fe38f63886",
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "domain": "spectrum.ieee.org",
+      "category": "Systems",
+      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or…",
+      "tags": [
+        "Ieee-history-center",
+        "Ieee-news",
+        "Patent",
+        "Tech-history",
+        "Telephone",
+        "Type-ti",
+        "story"
+      ],
+      "published_at": "2026-12-24T19:00:03+00:00",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 80,
+          "comments": 24,
+          "thread_url": "https://news.ycombinator.com/item?id=51054657"
         },
         {
-          "name": "lobste.rs",
-          "score": 5,
+          "name": "IEEE Spectrum",
+          "score": 0,
           "comments": 0,
-          "thread_url": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language"
+          "thread_url": "https://spectrum.ieee.org/ieee-150-years-telephone"
         }
       ]
     },
@@ -539,8 +494,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 35,
-          "comments": 9,
+          "score": 67,
+          "comments": 13,
           "thread_url": "https://news.ycombinator.com/item?id=51048204"
         }
       ]
@@ -571,8 +526,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 35,
-          "comments": 1,
+          "score": 63,
+          "comments": 3,
           "thread_url": "https://news.ycombinator.com/item?id=51051727"
         },
         {
@@ -602,114 +557,148 @@
       ]
     },
     {
-      "id": "HN-51052555",
-      "title": "Why does England have green belts?",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "domain": "worksinprogress.co",
+      "id": "HN-51048642",
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "domain": "teletext.mb21.co.uk",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T18:49:05Z",
+      "published_at": "2026-12-25T12:03:11Z",
       "sources": [
         {
           "name": "HN",
-          "score": 33,
-          "comments": 28,
-          "thread_url": "https://news.ycombinator.com/item?id=51052555"
+          "score": 59,
+          "comments": 15,
+          "thread_url": "https://news.ycombinator.com/item?id=51048642"
         }
       ]
     },
     {
-      "id": "HN-51051835",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "domain": "youtube.com",
+      "id": "HN-51057482",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "domain": "coryzue.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T17:44:51Z",
+      "published_at": "2026-12-26T04:40:48Z",
       "sources": [
         {
           "name": "HN",
-          "score": 33,
-          "comments": 5,
-          "thread_url": "https://news.ycombinator.com/item?id=51051835"
+          "score": 58,
+          "comments": 35,
+          "thread_url": "https://news.ycombinator.com/item?id=51057482"
         }
       ]
     },
     {
-      "id": "HN-51053701",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "domain": "heartofthelake.art",
+      "id": "HN-51055742",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "domain": "asminternational.org",
+      "category": "Hardware",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-26T00:39:14Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 52,
+          "comments": 31,
+          "thread_url": "https://news.ycombinator.com/item?id=51055742"
+        }
+      ]
+    },
+    {
+      "id": "HN-51056536",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "domain": "mindstalk.net",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T20:44:57Z",
+      "published_at": "2026-12-26T02:23:44Z",
       "sources": [
         {
           "name": "HN",
           "score": 31,
-          "comments": 27,
-          "thread_url": "https://news.ycombinator.com/item?id=51053701"
+          "comments": 8,
+          "thread_url": "https://news.ycombinator.com/item?id=51056536"
         }
       ]
     },
     {
-      "id": "1f76b7fe38f63886",
-      "title": "IEEE Commemorates 150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "domain": "spectrum.ieee.org",
-      "category": "Systems",
-      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or…",
+      "id": "HN-51056331",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "domain": "eevblog.com",
+      "category": "Dev Tools",
+      "summary": "",
       "tags": [
-        "Ieee-history-center",
-        "Ieee-news",
-        "Patent",
-        "Tech-history",
-        "Telephone",
-        "Type-ti",
         "story"
       ],
-      "published_at": "2026-12-24T19:00:03+00:00",
+      "published_at": "2026-12-26T01:53:14Z",
       "sources": [
         {
           "name": "HN",
           "score": 28,
-          "comments": 4,
-          "thread_url": "https://news.ycombinator.com/item?id=51054657"
-        },
-        {
-          "name": "IEEE Spectrum",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+          "comments": 2,
+          "thread_url": "https://news.ycombinator.com/item?id=51056331"
         }
       ]
     },
     {
-      "id": "HN-51054032",
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
+      "id": "324d29ff2f86e8c3",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "domain": "bair.berkeley.edu",
+      "category": "AI / ML",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like…",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-21T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 27,
+          "comments": 5,
+          "thread_url": "https://news.ycombinator.com/item?id=51055548"
+        },
+        {
+          "name": "BAIR",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+        }
+      ]
+    },
+    {
+      "id": "HN-51056627",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
       "domain": "github.com",
       "category": "Dev Tools",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-25T21:17:37Z",
+      "published_at": "2026-12-26T02:35:56Z",
       "sources": [
         {
           "name": "HN",
-          "score": 13,
-          "comments": 1,
-          "thread_url": "https://news.ycombinator.com/item?id=51054032"
+          "score": 12,
+          "comments": 3,
+          "thread_url": "https://news.ycombinator.com/item?id=51056627"
         }
       ]
     },
@@ -728,8 +717,8 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 164,
-          "comments": 34,
+          "score": 168,
+          "comments": 36,
           "thread_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"
         },
         {
@@ -759,6 +748,27 @@
       ]
     },
     {
+      "id": "lobste.rs-bbzmrx",
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "domain": "michael.stapelberg.ch",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "go",
+        "networking"
+      ],
+      "published_at": "2026-12-25T02:41:55.519-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 27,
+          "comments": 5,
+          "thread_url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me"
+        }
+      ]
+    },
+    {
       "id": "26514387f5d1e6df",
       "title": "Happy Holidays to you and all of your folks",
       "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
@@ -772,7 +782,7 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 201,
+          "score": 207,
           "comments": 14,
           "thread_url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
         },
@@ -798,30 +808,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 58,
-          "comments": 5,
+          "score": 60,
+          "comments": 7,
           "thread_url": "https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-bbzmrx",
-      "title": "My vibe-coded Go WiFi supplicant gets me online",
-      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-      "domain": "michael.stapelberg.ch",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "go",
-        "networking"
-      ],
-      "published_at": "2026-12-25T02:41:55.519-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 13,
-          "comments": 5,
-          "thread_url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me"
         }
       ]
     },
@@ -840,9 +829,30 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 8,
-          "comments": 10,
+          "score": 10,
+          "comments": 15,
           "thread_url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-7vpva4",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "domain": "phoronix.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "design",
+        "linux"
+      ],
+      "published_at": "2026-12-24T20:30:13.193-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 34,
+          "comments": 17,
+          "thread_url": "https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde"
         }
       ]
     },
@@ -860,36 +870,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 38,
+          "score": 42,
           "comments": 5,
           "thread_url": "https://lobste.rs/s/zkkjzg/irc_docs_links"
-        }
-      ]
-    },
-    {
-      "id": "5abea243e4ae43fb",
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
-      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-      "domain": "phoronix.com",
-      "category": "Systems",
-      "summary": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort…",
-      "tags": [
-        "design",
-        "linux"
-      ],
-      "published_at": "2026-12-24T20:50:00+00:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 29,
-          "comments": 16,
-          "thread_url": "https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde"
-        },
-        {
-          "name": "Phoronix",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style"
         }
       ]
     },
@@ -907,50 +890,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 14,
-          "comments": 1,
+          "score": 17,
+          "comments": 2,
           "thread_url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-s0q0jc",
-      "title": "Futhark 1.0 released",
-      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-      "domain": "futhark-lang.org",
-      "category": "Dev Tools",
-      "summary": "",
-      "tags": [
-        "programming",
-        "release"
-      ],
-      "published_at": "2026-12-24T05:49:05.130-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 86,
-          "comments": 15,
-          "thread_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-dwk7u1",
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "domain": "arjunbajaj.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "programming"
-      ],
-      "published_at": "2026-12-24T17:17:34.887-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 40,
-          "comments": 3,
-          "thread_url": "https://lobste.rs/s/dwk7u1/roc_is_sans_io"
         }
       ]
     },
@@ -983,7 +925,7 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 9,
+          "score": 13,
           "comments": 1,
           "thread_url": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver"
         },
@@ -1017,9 +959,97 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 3,
+          "score": 5,
           "comments": 0,
           "thread_url": "https://lobste.rs/s/psr9vz/dev_mystery_hunt"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-qhu8j9",
+      "title": "What makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "domain": "abhamra.com",
+      "category": "Dev Tools",
+      "summary": "",
+      "tags": [
+        "programming"
+      ],
+      "published_at": "2026-12-25T11:32:22.434-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 5,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-s0q0jc",
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "domain": "futhark-lang.org",
+      "category": "Dev Tools",
+      "summary": "",
+      "tags": [
+        "programming",
+        "release"
+      ],
+      "published_at": "2026-12-24T05:49:05.130-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 89,
+          "comments": 15,
+          "thread_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-dwk7u1",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "domain": "arjunbajaj.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "programming"
+      ],
+      "published_at": "2026-12-24T17:17:34.887-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 41,
+          "comments": 3,
+          "thread_url": "https://lobste.rs/s/dwk7u1/roc_is_sans_io"
+        }
+      ]
+    },
+    {
+      "id": "760a5320fbe9c734",
+      "title": "Distrobox 2.0.0 released (rewritten in Go)",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "domain": "phoronix.com",
+      "category": "Systems",
+      "summary": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a…",
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 12,
+          "comments": 1,
+          "thread_url": "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go"
+        },
+        {
+          "name": "Phoronix",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.phoronix.com/news/Distrobox-2.0-Released"
         }
       ]
     },
@@ -1044,29 +1074,44 @@
       ]
     },
     {
-      "id": "760a5320fbe9c734",
-      "title": "Distrobox 2.0.0 released (rewritten in Go)",
-      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-      "domain": "phoronix.com",
-      "category": "Systems",
-      "summary": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a…",
+      "id": "lobste.rs-rxkhqz",
+      "title": "Handwritten Digit Recognition",
+      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "domain": "code.jsoftware.com",
+      "category": "AI / ML",
+      "summary": "",
       "tags": [
-        "linux",
-        "release"
+        "ai",
+        "apl"
       ],
-      "published_at": "2026-12-25T05:00:00+00:00",
+      "published_at": "2026-12-25T22:51:38.136-06:00",
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 8,
-          "comments": 1,
-          "thread_url": "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go"
-        },
-        {
-          "name": "Phoronix",
-          "score": 0,
+          "score": 1,
           "comments": 0,
-          "thread_url": "https://www.phoronix.com/news/Distrobox-2.0-Released"
+          "thread_url": "https://lobste.rs/s/rxkhqz/handwritten_digit_recognition"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-nwenxs",
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "domain": "sciencedirect.com",
+      "category": "Dev Tools",
+      "summary": "",
+      "tags": [
+        "apl",
+        "performance"
+      ],
+      "published_at": "2026-12-25T22:50:51.913-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 1,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/nwenxs/comparing_parallel_functional_array"
         }
       ]
     },
@@ -1086,7 +1131,7 @@
         {
           "name": "lobste.rs",
           "score": 62,
-          "comments": 5,
+          "comments": 6,
           "thread_url": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"
         },
         {
@@ -1118,9 +1163,29 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 18,
+          "score": 19,
           "comments": 2,
           "thread_url": "https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-folnqa",
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "domain": "status.zerotier.com",
+      "category": "Security",
+      "summary": "",
+      "tags": [
+        "security"
+      ],
+      "published_at": "2026-12-25T01:32:57.189-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 8,
+          "comments": 4,
+          "thread_url": "https://lobste.rs/s/folnqa/zerotier_data_security_incident"
         }
       ]
     },
@@ -1138,7 +1203,7 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 15,
+          "score": 16,
           "comments": 0,
           "thread_url": "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0"
         }
@@ -1158,79 +1223,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 69,
+          "score": 70,
           "comments": 3,
           "thread_url": "https://lobste.rs/s/pct003/gram_3_8_0_released"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-folnqa",
-      "title": "ZeroTier data security incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "domain": "status.zerotier.com",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "security"
-      ],
-      "published_at": "2026-12-25T01:32:57.189-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 7,
-          "comments": 3,
-          "thread_url": "https://lobste.rs/s/folnqa/zerotier_data_security_incident"
-        }
-      ]
-    },
-    {
-      "id": "9ca8a01c121cd152",
-      "title": "AI agents look a lot like malware",
-      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-      "domain": "youtube.com",
-      "category": "AI / ML",
-      "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
-      "tags": [
-        "Home Entertainment",
-        "privacy",
-        "video"
-      ],
-      "published_at": "2026-12-21T23:00:10+00:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 13,
-          "comments": 2,
-          "thread_url": "https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware"
-        },
-        {
-          "name": "ZDNet",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-zofm3d",
-      "title": "mGBA 0.11.0",
-      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
-      "domain": "mgba.io",
-      "category": "Dev Tools",
-      "summary": "",
-      "tags": [
-        "games",
-        "release",
-        "retrocomputing"
-      ],
-      "published_at": "2026-12-24T07:03:34.357-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 51,
-          "comments": 1,
-          "thread_url": "https://lobste.rs/s/zofm3d/mgba_0_11_0"
         }
       ]
     },
@@ -1248,29 +1243,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 17,
+          "score": 22,
           "comments": 0,
           "thread_url": "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-oyfp7p",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "domain": "simedw.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "mobile"
-      ],
-      "published_at": "2026-12-25T05:55:38.455-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 4,
-          "comments": 0,
-          "thread_url": "https://lobste.rs/s/oyfp7p/i_built_live_commentator_for_my_kids_table"
         }
       ]
     },
@@ -1439,7 +1414,7 @@
       ]
     },
     {
-      "id": "Ars Technica-https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "id": "c28683cb1a18ae7a",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "domain": "arstechnica.com",
@@ -1461,6 +1436,12 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261226/p1#a261226p1"
         }
       ]
     },
@@ -1556,7 +1537,7 @@
       ]
     },
     {
-      "id": "24f45dc8cd4dfd6f",
+      "id": "Ars Technica-https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "domain": "arstechnica.com",
@@ -1568,7 +1549,6 @@
         "Donald Trump",
         "Policy",
         "export curbs",
-        "government",
         "rare earths",
         "us-china trade war"
       ],
@@ -1579,12 +1559,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-        },
-        {
-          "name": "Slashdot",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed"
         }
       ]
     },
@@ -2719,7 +2693,7 @@
       ]
     },
     {
-      "id": "29e3a5d5473e3400",
+      "id": "0fdd82d527f8f5cb",
       "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
       "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
       "domain": "theregister.com",
@@ -2728,7 +2702,6 @@
       "tags": [
         "MSFT Content",
         "Physics",
-        "Pro",
         "bofh"
       ],
       "published_at": "2026-12-25T04:00:00+00:00",
@@ -2738,12 +2711,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958"
-        },
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/pro/now-thats-a-dream-tree-scientists-create-a-christmas-tree-out-of-a-single-molecule-composed-of-39-carbon-atoms"
         },
         {
           "name": "ScienceAlert",
@@ -3110,6 +3077,26 @@
       ]
     },
     {
+      "id": "ZDNet-1486400",
+      "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+      "url": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+      "domain": "zdnet.com",
+      "category": "Systems",
+      "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
+      "tags": [
+        "Home Entertainment"
+      ],
+      "published_at": "2026-12-21T23:00:10+00:00",
+      "sources": [
+        {
+          "name": "ZDNet",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/"
+        }
+      ]
+    },
+    {
       "id": "ZDNet-1485259",
       "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
       "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
@@ -3256,6 +3243,134 @@
       ]
     },
     {
+      "id": "TechRadar-jgZyyzGnChvuqXBP9dHQPZ",
+      "title": "How to watch South Africa vs England 2026 2nd Test: Free Cricket Streams & TV Channels",
+      "url": "https://www.techradar.com/entertainment/cricket/watch-south-africa-vs-england-2026-2nd-test-free",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "All the ways to watch the South Africa vs England 2026 2nd Test for free from anywhere – it's advantage England as the sides head to Centurion for round two.",
+      "tags": [
+        "Entertainment",
+        "How to Watch",
+        "How to Watch Cricket",
+        "How to Watch Sport"
+      ],
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/entertainment/cricket/watch-south-africa-vs-england-2026-2nd-test-free"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-DfuEdXHxRCsCPVL47LoLBe",
+      "title": "I’ve found the 18 best Apple Boxing Day deals in Australia — save up to 40% on iPhones, AirPods, Apple Watches and more",
+      "url": "https://www.techradar.com/seasonal-sales/best-apple-boxing-day-deals-au",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "Boxing Day is officially here, and I've found lots of great deals on Apple devices like iPhones, AirPods, Apple Watches, Macs, iPads and many more, with prices starting at AU$37.",
+      "tags": [
+        "Seasonal Sales"
+      ],
+      "published_at": "2026-12-26T01:56:27+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/seasonal-sales/best-apple-boxing-day-deals-au"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-x2wPdpKmaQHN8LQNM2ch5E",
+      "title": "The Garmin Boxing Day deals are strong at Amazon AU — save up to 46% on watches, dash cams and GPS units",
+      "url": "https://www.techradar.com/seasonal-sales/the-garmin-boxing-day-deals-are-strong-at-amazon-au-save-up-to-46-percent-on-watches-dash-cams-and-gps-units",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "If you’re looking to upgrade your smartwatch or your car accessories like dash cams and standalone GPS units heading into the new year, these Garmin deals might be right up your alley, with prices starting at AU$146.",
+      "tags": [
+        "Seasonal Sales"
+      ],
+      "published_at": "2026-12-26T01:15:55+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/seasonal-sales/the-garmin-boxing-day-deals-are-strong-at-amazon-au-save-up-to-46-percent-on-watches-dash-cams-and-gps-units"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-bmMzQScixSaJr5q8UNmrUo",
+      "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
+      "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
+      "domain": "techradar.com",
+      "category": "AI / ML",
+      "summary": "University of California researchers developed a language model that uses over 96% less energy during testing while achieving accuracy close to conventional alternatives",
+      "tags": [
+        "AI Platforms & Assistants",
+        "Pro"
+      ],
+      "published_at": "2026-12-26T01:05:00+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-AszoeiCvjsPaUt8uR8XMYi",
+      "title": "Dreame's Aussie Boxing Day sale has landed — nab up to 76% off robot vacuums, steam cleaners, purifiers, hairdryers and so much more",
+      "url": "https://www.techradar.com/seasonal-sales/dreame-boxing-day-au",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "Dreame has discounted a range of its home appliances for Boxing Day, now up to 76% off.",
+      "tags": [
+        "Home",
+        "Small Appliances",
+        "Vacuums"
+      ],
+      "published_at": "2026-12-26T00:42:37+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/seasonal-sales/dreame-boxing-day-au"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-QZjUJoj2p8axBgxUWKEmfa",
+      "title": "Wake up to better coffee in 2027 – I’ve found 8 compelling Boxing Day espresso machine deals from Ninja, Breville, De’Longhi and Philips",
+      "url": "https://www.techradar.com/home/coffee-machines/wake-up-to-better-coffee-in-2027-ive-found-8-compelling-boxing-day-espresso-machine-deals-from-ninja-breville-delonghi-and-philips",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "From hands-on espresso machines to one-touch wonders, I’ve handpicked eight post-Christmas coffee machine deals to suit a range of tastes and budgets.",
+      "tags": [
+        "Coffee Machines",
+        "Home",
+        "Small Appliances"
+      ],
+      "published_at": "2026-12-26T00:19:26+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/home/coffee-machines/wake-up-to-better-coffee-in-2027-ive-found-8-compelling-boxing-day-espresso-machine-deals-from-ninja-breville-delonghi-and-philips"
+        }
+      ]
+    },
+    {
       "id": "TechRadar-xXuEp63BTNy3f2rkE8eZxh",
       "title": "Quordle hints and answers for Saturday, December 26 (game #1797)",
       "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-26-december-2026",
@@ -3364,119 +3479,22 @@
       ]
     },
     {
-      "id": "TechRadar-ELKSRXddTByaVbGmGCHZM",
-      "title": "Rewatching The Lord of the Rings this Christmas? Put your Middle-earth knowledge to the test with our quiz",
-      "url": "https://www.techradar.com/entertainment/are-you-a-tolkien-scholar-or-just-here-for-second-breakfast-take-our-lord-of-the-rings-quiz",
-      "domain": "techradar.com",
-      "category": "Systems",
-      "summary": "Think you know everything there is to know about Tolkien's literary and cinematic legacy? These 30 questions might surprise you.",
-      "tags": [
-        "Entertainment",
-        "Gaming"
-      ],
-      "published_at": "2026-12-25T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/entertainment/are-you-a-tolkien-scholar-or-just-here-for-second-breakfast-take-our-lord-of-the-rings-quiz"
-        }
-      ]
-    },
-    {
-      "id": "TechRadar-UB8REDjcGBJbeoZmg8gmdQ",
-      "title": "5 Siri AI tricks every iPhone user should know",
-      "url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
-      "domain": "techradar.com",
+      "id": "Slashdot-https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
+      "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "domain": "slashdot.org",
       "category": "AI / ML",
-      "summary": "If you got a new iPhone for Christmas, don’t just use Siri to set timers and check the weather — here are 5 things you should try with Apple’s new Siri AI.",
+      "summary": "Axios reports: Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios. Insiders say the company's high-profile promise to \"pace the frontier\" by…",
       "tags": [
-        "AI Platforms & Assistants",
-        "Apple Intelligence"
+        "ai"
       ],
-      "published_at": "2026-12-25T19:00:00+00:00",
+      "published_at": "2026-12-26T03:00:00+00:00",
       "sources": [
         {
-          "name": "TechRadar",
+          "name": "Slashdot",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away"
-        }
-      ]
-    },
-    {
-      "id": "af2d15120c1e3995",
-      "title": "Smashing Security podcast #498: Christmas special 2026",
-      "url": "https://grahamcluley.com/smashing-security-podcast-498/",
-      "domain": "grahamcluley.com",
-      "category": "Security",
-      "summary": "Here's how to watch the Amandaland Christmas special for free from anywhere this Christmas Day, as Lucy Punch returns for another dose of festive chaos on BBC One.",
-      "tags": [
-        "AI",
-        "Entertainment",
-        "How to Watch",
-        "Podcast",
-        "Security threats",
-        "Smashing Security"
-      ],
-      "published_at": "2026-12-23T19:15:37+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/how-to-watch-amandaland-christmas-special-2026"
-        },
-        {
-          "name": "Graham Cluley",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://grahamcluley.com/smashing-security-podcast-498/"
-        }
-      ]
-    },
-    {
-      "id": "TechRadar-MdsYWZPfviVpbqQjpHoynm",
-      "title": "Just got a new iPhone? Here are 7 settings to change right away",
-      "url": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away",
-      "domain": "techradar.com",
-      "category": "Systems",
-      "summary": "I've highlighted seven iPhone settings to change as soon as you boot up your new device.",
-      "tags": [
-        "Phones",
-        "iOS",
-        "iPhone"
-      ],
-      "published_at": "2026-12-25T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away"
-        }
-      ]
-    },
-    {
-      "id": "TechRadar-7xXLwHLUz2DBQoRzzVmMDZ",
-      "title": "6 new 4K Blu-rays from December 2026 to add to your collection",
-      "url": "https://www.techradar.com/televisions/blu-ray/6-new-4k-blu-rays-from-december-2026-to-add-to-your-collection-including-spider-mans-latest-solo-outing-and-a-david-lynch-noir",
-      "domain": "techradar.com",
-      "category": "Systems",
-      "summary": "December has been another top-notch month for 4K Blu-ray and I've tested 6 of the best",
-      "tags": [
-        "Blu-ray",
-        "Home Theater",
-        "Televisions"
-      ],
-      "published_at": "2026-12-25T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/televisions/blu-ray/6-new-4k-blu-rays-from-december-2026-to-add-to-your-collection-including-spider-mans-latest-solo-outing-and-a-david-lynch-noir"
+          "thread_url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed"
         }
       ]
     },
@@ -3548,7 +3566,7 @@
       ]
     },
     {
-      "id": "Slashdot-https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "id": "a7e700ae3154824c",
       "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
       "url": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "domain": "yro.slashdot.org",
@@ -3564,6 +3582,12 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+        },
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261225/p16#a261225p16"
         }
       ]
     },
@@ -4345,6 +4369,42 @@
       ]
     },
     {
+      "id": "Techmeme-https://www.techmeme.com/261226/p2#a261226p2",
+      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p2#a261226p2",
+      "domain": "techmeme.com",
+      "category": "AI / ML",
+      "summary": "Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the…",
+      "tags": [],
+      "published_at": "2026-12-26T06:05:00+00:00",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261226/p2#a261226p2"
+        }
+      ]
+    },
+    {
+      "id": "Techmeme-https://www.techmeme.com/261225/p15#a261225p15",
+      "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
+      "url": "https://www.techmeme.com/261225/p15#a261225p15",
+      "domain": "techmeme.com",
+      "category": "Business",
+      "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates — Not so long ago, anyone with an iPhone and a…",
+      "tags": [],
+      "published_at": "2026-12-26T01:15:02+00:00",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261225/p15#a261225p15"
+        }
+      ]
+    },
+    {
       "id": "Techmeme-https://www.techmeme.com/261225/p14#a261225p14",
       "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
       "url": "https://www.techmeme.com/261225/p14#a261225p14",
@@ -4500,72 +4560,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.techmeme.com/261225/p7#a261225p7"
-        }
-      ]
-    },
-    {
-      "id": "Techmeme-https://www.techmeme.com/261225/p6#a261225p6",
-      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-      "url": "https://www.techmeme.com/261225/p6#a261225p6",
-      "domain": "techmeme.com",
-      "category": "AI / ML",
-      "summary": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can…",
-      "tags": [],
-      "published_at": "2026-12-25T11:50:00+00:00",
-      "sources": [
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261225/p6#a261225p6"
-        }
-      ]
-    },
-    {
-      "id": "86a4bc0288c4a4fc",
-      "title": "Yazio breach exposes deeply personal data of millions of users",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
-      "domain": "malwarebytes.com",
-      "category": "Security",
-      "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered…",
-      "tags": [
-        "Data breaches",
-        "News",
-        "Yazio",
-        "data breach",
-        "weight"
-      ],
-      "published_at": "2026-12-22T13:24:18+00:00",
-      "sources": [
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261225/p5#a261225p5"
-        },
-        {
-          "name": "Malwarebytes Labs",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users"
-        }
-      ]
-    },
-    {
-      "id": "Techmeme-https://www.techmeme.com/261225/p4#a261225p4",
-      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-      "url": "https://www.techmeme.com/261225/p4#a261225p4",
-      "domain": "techmeme.com",
-      "category": "AI / ML",
-      "summary": "Joshua McElwee / Reuters : Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power” — Pope Leo warned of the risks posed by artificial…",
-      "tags": [],
-      "published_at": "2026-12-25T10:55:01+00:00",
-      "sources": [
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261225/p4#a261225p4"
         }
       ]
     },
@@ -5449,6 +5443,24 @@
       ]
     },
     {
+      "id": "Phoronix-https://www.phoronix.com/news/Linux-7.5-Sound",
+      "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "domain": "phoronix.com",
+      "category": "Systems",
+      "summary": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+      "tags": [],
+      "published_at": "2026-12-26T01:38:36+00:00",
+      "sources": [
+        {
+          "name": "Phoronix",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.phoronix.com/news/Linux-7.5-Sound"
+        }
+      ]
+    },
+    {
       "id": "Phoronix-https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
       "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
       "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
@@ -6311,6 +6323,35 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/"
+        }
+      ]
+    },
+    {
+      "id": "InfoQ-https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "domain": "infoq.com",
+      "category": "Dev Tools",
+      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes…",
+      "tags": [
+        "AWS",
+        "Architecture & Design",
+        "Availability",
+        "Cloud",
+        "Cloud Architecture",
+        "DevOps",
+        "Elastic Block Storage",
+        "Elasticity",
+        "FinOps",
+        "news"
+      ],
+      "published_at": "2026-12-26T05:09:00+00:00",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
         }
       ]
     },
@@ -9315,7 +9356,7 @@
       "category": "Systems",
       "summary": "",
       "tags": [],
-      "published_at": "2026-12-26T00:16:29+00:00",
+      "published_at": "2026-12-26T06:17:38+00:00",
       "sources": [
         {
           "name": "Google Cloud",
@@ -9333,7 +9374,7 @@
       "category": "Systems",
       "summary": "",
       "tags": [],
-      "published_at": "2026-12-26T00:16:29+00:00",
+      "published_at": "2026-12-26T06:17:38+00:00",
       "sources": [
         {
           "name": "Google Cloud",
@@ -11933,6 +11974,27 @@
       ]
     },
     {
+      "id": "ServeTheHome-https://www.servethehome.com/?p=108470",
+      "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+      "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+      "domain": "servethehome.com",
+      "category": "Hardware",
+      "summary": "Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox The post STH Weekly Newsletters You Want to Subscribe in Q4 2026 appeared first on ServeTheHome .",
+      "tags": [
+        "News",
+        "STH"
+      ],
+      "published_at": "2026-12-26T04:17:51+00:00",
+      "sources": [
+        {
+          "name": "ServeTheHome",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/"
+        }
+      ]
+    },
+    {
       "id": "ServeTheHome-https://www.servethehome.com/?p=108370",
       "title": "Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB",
       "url": "https://www.servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb/",
@@ -12071,30 +12133,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/"
-        }
-      ]
-    },
-    {
-      "id": "ServeTheHome-https://www.servethehome.com/?p=108281",
-      "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
-      "url": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
-      "domain": "servethehome.com",
-      "category": "Hardware",
-      "summary": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we…",
-      "tags": [
-        "AM5",
-        "Dynatron",
-        "Other Components",
-        "amd",
-        "heatsink fan"
-      ],
-      "published_at": "2026-12-19T13:07:48+00:00",
-      "sources": [
-        {
-          "name": "ServeTheHome",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
         }
       ]
     },
@@ -12423,6 +12461,54 @@
       ]
     },
     {
+      "id": "Hackaday-https://hackaday.com/?p=1460190",
+      "title": "Sunset Vibes with a Camper Van Night Light",
+      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+      "domain": "hackaday.com",
+      "category": "Hardware",
+      "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This …read more",
+      "tags": [
+        "Arduino Hacks",
+        "LED Hacks",
+        "News",
+        "arduino nano",
+        "camper van",
+        "night light"
+      ],
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/"
+        }
+      ]
+    },
+    {
+      "id": "Hackaday-https://hackaday.com/?p=1459853",
+      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
+      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+      "domain": "hackaday.com",
+      "category": "Hardware",
+      "summary": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more",
+      "tags": [
+        "Games",
+        "browser game",
+        "global thermonuclear war",
+        "simulation"
+      ],
+      "published_at": "2026-12-26T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/"
+        }
+      ]
+    },
+    {
       "id": "Hackaday-https://hackaday.com/?p=1459925",
       "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
       "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
@@ -12517,59 +12603,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/"
-        }
-      ]
-    },
-    {
-      "id": "Hackaday-https://hackaday.com/?p=1435596",
-      "title": "Experimental Demonstration of Electron–Photon Entanglement",
-      "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
-      "domain": "hackaday.com",
-      "category": "Hardware",
-      "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more",
-      "tags": [
-        "Science",
-        "quantum entanglement",
-        "transmission electron microscope"
-      ],
-      "published_at": "2026-12-25T09:00:01+00:00",
-      "sources": [
-        {
-          "name": "Hackaday",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/"
-        }
-      ]
-    },
-    {
-      "id": "Hackaday-https://hackaday.com/?p=1460126",
-      "title": "Clamshell iBook G3 Gets Display Upgrade",
-      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-      "domain": "hackaday.com",
-      "category": "Hardware",
-      "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
-      "tags": [
-        "Retrocomputing",
-        "apple",
-        "clamshell",
-        "display",
-        "driver",
-        "g3",
-        "ibook",
-        "power pc",
-        "rom",
-        "upgrade",
-        "video",
-        "xga"
-      ],
-      "published_at": "2026-12-25T06:00:03+00:00",
-      "sources": [
-        {
-          "name": "Hackaday",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/"
         }
       ]
     },
@@ -12960,6 +12993,36 @@
       ]
     },
     {
+      "id": "Wccftech-https://wccftech.com/?p=1764353",
+      "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
+      "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
+      "domain": "wccftech.com",
+      "category": "Hardware",
+      "summary": "VIPT, a fork of the VODKA Grand Theft Auto VI unofficial PC port, has added path tracing to Rockstar's latest open world masterpiece, showing off substantial visual improvements in some shots, though others aren't that different. Modder…",
+      "tags": [
+        "Featured",
+        "GTA 6 path tracing",
+        "GTA VI path tracing",
+        "Gaming",
+        "Grand Theft Auto 6 PC",
+        "Grand Theft Auto VI",
+        "Grand Theft Auto VI PC",
+        "News",
+        "VIPT",
+        "VODKA",
+        "grand theft auto 6"
+      ],
+      "published_at": "2026-12-26T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/"
+        }
+      ]
+    },
+    {
       "id": "Wccftech-https://wccftech.com/?p=1764308",
       "title": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware",
       "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
@@ -13194,33 +13257,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year/"
-        }
-      ]
-    },
-    {
-      "id": "Wccftech-https://wccftech.com/?p=1764210",
-      "title": "Claude Opus 5.5 Hacked A GIGABYTE OLED Gaming Monitor To Unlock A Dimming Switch Because One Modder Wanted Better, Brighter Viewing In Path of Exile 2",
-      "url": "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/",
-      "domain": "wccftech.com",
-      "category": "AI / ML",
-      "summary": "OLED gaming monitor owners who are frustrated by aggressive brightness dimming during HUD-heavy games like Path of Exile 2, dark film scenes, or late night coding sessions now have a community-made workaround on GitHub thanks to one…",
-      "tags": [
-        "AI",
-        "Claude Opus 5.5",
-        "Featured",
-        "Gaming Monitor",
-        "Gigabyte",
-        "Hardware",
-        "News",
-        "Path of Exile 2"
-      ],
-      "published_at": "2026-12-25T09:14:20+00:00",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/"
         }
       ]
     },
@@ -15245,6 +15281,29 @@
       ]
     },
     {
+      "id": "Graham Cluley-https://grahamcluley.com/?p=17352462",
+      "title": "Smashing Security podcast #498: Christmas special 2026",
+      "url": "https://grahamcluley.com/smashing-security-podcast-498/",
+      "domain": "grahamcluley.com",
+      "category": "Security",
+      "summary": "It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead. Lianne Potter and Geoff White add entries to…",
+      "tags": [
+        "AI",
+        "Podcast",
+        "Security threats",
+        "Smashing Security"
+      ],
+      "published_at": "2026-12-23T19:15:37+00:00",
+      "sources": [
+        {
+          "name": "Graham Cluley",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://grahamcluley.com/smashing-security-podcast-498/"
+        }
+      ]
+    },
+    {
       "id": "Graham Cluley-https://grahamcluley.com/?p=17352470",
       "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
       "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
@@ -16068,6 +16127,30 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud"
+        }
+      ]
+    },
+    {
+      "id": "Malwarebytes Labs-https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "title": "Yazio breach exposes deeply personal data of millions of users",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "domain": "malwarebytes.com",
+      "category": "Security",
+      "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
+      "tags": [
+        "Data breaches",
+        "News",
+        "Yazio",
+        "data breach",
+        "weight"
+      ],
+      "published_at": "2026-12-22T13:24:18+00:00",
+      "sources": [
+        {
+          "name": "Malwarebytes Labs",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users"
         }
       ]
     },
@@ -17990,24 +18073,6 @@
       ]
     },
     {
-      "id": "BAIR-https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "domain": "bair.berkeley.edu",
-      "category": "AI / ML",
-      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like…",
-      "tags": [],
-      "published_at": "2026-12-21T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "BAIR",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
-        }
-      ]
-    },
-    {
       "id": "BAIR-https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "title": "Learning Continually from Inference Compute",
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
@@ -18356,6 +18421,31 @@
       ]
     },
     {
+      "id": "Simon Willison-https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "domain": "simonwillison.net",
+      "category": "AI / ML",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but…",
+      "tags": [
+        "ai",
+        "ai-ethics",
+        "anthropic",
+        "claude",
+        "generative-ai",
+        "llms"
+      ],
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ]
+    },
+    {
       "id": "Simon Willison-https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "title": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -18584,28 +18674,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
-        }
-      ]
-    },
-    {
-      "id": "Simon Willison-https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "domain": "simonwillison.net",
-      "category": "Systems",
-      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3…",
-      "tags": [
-        "datasette",
-        "datasette-lite",
-        "youtube"
-      ],
-      "published_at": "2026-12-21T20:27:51+00:00",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
         }
       ]
     },
@@ -19149,6 +19217,24 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/"
+        }
+      ]
+    },
+    {
+      "id": "Eugene Yan-https://eugeneyan.com//writing/2026-review/",
+      "title": "2026 Year in Review",
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "domain": "eugeneyan.com",
+      "category": "AI / ML",
+      "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+      "tags": [],
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Eugene Yan",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://eugeneyan.com/writing/2026-review"
         }
       ]
     },
@@ -19925,6 +20011,48 @@
       ]
     },
     {
+      "id": "ScienceAlert-https://www.sciencealert.com/?p=234425",
+      "title": "Astronomers Have Detected Radio Signals Coming Directly From an Exoplanet For The First Time",
+      "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time",
+      "domain": "sciencealert.com",
+      "category": "Science",
+      "summary": "Hello? ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "tags": [
+        "MSFT Content",
+        "Space"
+      ],
+      "published_at": "2026-12-26T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time"
+        }
+      ]
+    },
+    {
+      "id": "ScienceAlert-https://www.sciencealert.com/?p=234638",
+      "title": "4,000-Year-Old Human Bone Holds Oldest Known Evidence of a Smallpox-Related Virus",
+      "url": "https://www.sciencealert.com/4000-year-old-human-bone-holds-oldest-known-evidence-of-a-smallpox-related-virus",
+      "domain": "sciencealert.com",
+      "category": "Science",
+      "summary": "One of the deadliest infections in human history. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "tags": [
+        "Health",
+        "MSFT Content"
+      ],
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.sciencealert.com/4000-year-old-human-bone-holds-oldest-known-evidence-of-a-smallpox-related-virus"
+        }
+      ]
+    },
+    {
       "id": "6033700723410240",
       "title": "Earth's Seasons Are Strangely Out of Sync, Scientists Detect From Space",
       "url": "https://www.sciencealert.com/earths-seasons-are-strangely-out-of-sync-scientists-detect-from-space",
@@ -20056,48 +20184,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.sciencealert.com/subtle-body-change-as-you-age-linked-to-a-42-higher-risk-of-dementia"
-        }
-      ]
-    },
-    {
-      "id": "ScienceAlert-https://www.sciencealert.com/?p=234339",
-      "title": "Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks",
-      "url": "https://www.sciencealert.com/intermittent-fasting-reversed-diabetes-in-mice-in-just-5-weeks",
-      "domain": "sciencealert.com",
-      "category": "Science",
-      "summary": "This is why rest is important. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "tags": [
-        "Health",
-        "MSFT Content"
-      ],
-      "published_at": "2026-12-24T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.sciencealert.com/intermittent-fasting-reversed-diabetes-in-mice-in-just-5-weeks"
-        }
-      ]
-    },
-    {
-      "id": "ScienceAlert-https://www.sciencealert.com/?p=234405",
-      "title": "The Tragic True Story of a Woman Who Entered a Hibernation-Like State Every Winter",
-      "url": "https://www.sciencealert.com/the-tragic-true-story-of-a-woman-who-entered-a-hibernation-like-state-every-winter",
-      "domain": "sciencealert.com",
-      "category": "Science",
-      "summary": "How is this even possible? ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "tags": [
-        "Health",
-        "MSFT Content"
-      ],
-      "published_at": "2026-12-24T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.sciencealert.com/the-tragic-true-story-of-a-woman-who-entered-a-hibernation-like-state-every-winter"
         }
       ]
     },
@@ -20399,27 +20485,6 @@
       ]
     },
     {
-      "id": "Live Science-jB7ejJdv3RZUgJMTEdRyr8",
-      "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-      "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-      "domain": "livescience.com",
-      "category": "Science",
-      "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-      "tags": [
-        "Optics",
-        "Products"
-      ],
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Live Science",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing"
-        }
-      ]
-    },
-    {
       "id": "Live Science-iPf74xqGWTuSWo4biKUzQF",
       "title": "Can we mine Earth's hydrogen?",
       "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
@@ -20437,6 +20502,27 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen"
+        }
+      ]
+    },
+    {
+      "id": "Live Science-jB7ejJdv3RZUgJMTEdRyr8",
+      "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+      "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+      "domain": "livescience.com",
+      "category": "Science",
+      "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
+      "tags": [
+        "Optics",
+        "Products"
+      ],
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Live Science",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing"
         }
       ]
     },

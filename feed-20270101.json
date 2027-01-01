@@ -1,56 +1,30 @@
 {
-  "generated_at": "2027-01-01T02:08:39+00:00",
+  "generated_at": "2027-01-01T09:56:09+00:00",
   "items": [
     {
-      "id": "5d6ee5bbc8b62e0b",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "domain": "mooth.ai",
-      "category": "Security",
-      "summary": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature — On https://github.com/... First, if you have training…",
-      "tags": [
-        "security",
-        "story"
-      ],
-      "published_at": "2026-12-31T15:01:25Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 1317,
-          "comments": 469,
-          "thread_url": "https://news.ycombinator.com/item?id=51133672"
-        },
-        {
-          "name": "lobste.rs",
-          "score": 15,
-          "comments": 4,
-          "thread_url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
-        },
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p16#a261231p16"
-        }
-      ]
-    },
-    {
-      "id": "31b94413379a38fa",
+      "id": "c7c10917998f2751",
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
       "domain": "spacexsi.com",
-      "category": "Systems",
+      "category": "AI / ML",
       "summary": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from…",
       "tags": [
+        "ai",
         "ainews: weekday roundups",
-        "story"
+        "generative-ai",
+        "grok",
+        "llm-release",
+        "llms",
+        "story",
+        "training-data",
+        "xai"
       ],
       "published_at": "2026-12-31T20:43:39Z",
       "sources": [
         {
           "name": "HN",
-          "score": 703,
-          "comments": 498,
+          "score": 980,
+          "comments": 681,
           "thread_url": "https://news.ycombinator.com/item?id=51138528"
         },
         {
@@ -64,6 +38,12 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://latent.space/p/ainews-grok-5/"
+        },
+        {
+          "name": "Simon Willison",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
         }
       ]
     },
@@ -83,8 +63,8 @@
       "sources": [
         {
           "name": "HN",
-          "score": 660,
-          "comments": 534,
+          "score": 895,
+          "comments": 608,
           "thread_url": "https://news.ycombinator.com/item?id=51134890"
         },
         {
@@ -96,12 +76,12 @@
       ]
     },
     {
-      "id": "a74abd3393abb1b3",
+      "id": "HN-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "domain": "river.ai",
       "category": "AI / ML",
-      "summary": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Open-Weight Pretraining Beyond Frontier Efficiency — Today we are…",
+      "summary": "",
       "tags": [
         "story"
       ],
@@ -109,51 +89,19 @@
       "sources": [
         {
           "name": "HN",
-          "score": 584,
-          "comments": 142,
+          "score": 850,
+          "comments": 211,
           "thread_url": "https://news.ycombinator.com/item?id=51136885"
-        },
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p14#a261231p14"
         }
       ]
     },
     {
-      "id": "d8cbec4acecb884b",
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "domain": "brendangregg.com",
-      "category": "Systems",
-      "summary": "We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of…",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-28T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 315,
-          "comments": 55,
-          "thread_url": "https://news.ycombinator.com/item?id=51131787"
-        },
-        {
-          "name": "Brendan Gregg",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
-        }
-      ]
-    },
-    {
-      "id": "HN-51139671",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "id": "fb2cd0616df18953",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "url": "https://news.ycombinator.com/item?id=51139671",
       "domain": "news.ycombinator.com",
       "category": "Systems",
-      "summary": "",
+      "summary": "Ziqian Zhong / LessWrong : Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none — In a fictional setup, we asked Opus 5, Opus 5.5…",
       "tags": [
         "story"
       ],
@@ -161,101 +109,41 @@
       "sources": [
         {
           "name": "HN",
-          "score": 266,
-          "comments": 175,
+          "score": 600,
+          "comments": 426,
           "thread_url": "https://news.ycombinator.com/item?id=51139671"
-        }
-      ]
-    },
-    {
-      "id": "HN-51132881",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "domain": "wwws.nightwatchcybersecurity.com",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-31T14:04:36Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 252,
-          "comments": 148,
-          "thread_url": "https://news.ycombinator.com/item?id=51132881"
-        }
-      ]
-    },
-    {
-      "id": "e7fdec104e3c00cb",
-      "title": "Niri 26.12 released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "domain": "lwn.net",
-      "category": "Systems",
-      "summary": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for…",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-31T14:17:58+00:00",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 180,
-          "comments": 80,
-          "thread_url": "https://news.ycombinator.com/item?id=51133629"
         },
         {
-          "name": "LWN.net",
+          "name": "Techmeme",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://lwn.net/Articles/1117144/"
+          "thread_url": "https://www.techmeme.com/270101/p2#a270101p2"
         }
       ]
     },
     {
-      "id": "HN-51140369",
-      "title": "What Do People Do All Day?",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "domain": "bcantrill.dtrace.org",
+      "id": "HN-51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "domain": "thelastshelf.org",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-31T23:45:18Z",
+      "published_at": "2026-12-31T19:19:02Z",
       "sources": [
         {
           "name": "HN",
-          "score": 163,
-          "comments": 118,
-          "thread_url": "https://news.ycombinator.com/item?id=51140369"
-        }
-      ]
-    },
-    {
-      "id": "HN-51135159",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "domain": "nimony.org",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-31T16:39:45Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 153,
-          "comments": 48,
-          "thread_url": "https://news.ycombinator.com/item?id=51135159"
+          "score": 487,
+          "comments": 92,
+          "thread_url": "https://news.ycombinator.com/item?id=51137492"
         }
       ]
     },
     {
       "id": "HN-51139409",
-      "title": "Ask HN: Good Alternatives to Claude?",
+      "title": "Ask HN: Good alternatives to Claude?",
       "url": "https://news.ycombinator.com/item?id=51139409",
       "domain": "news.ycombinator.com",
       "category": "AI / ML",
@@ -267,9 +155,36 @@
       "sources": [
         {
           "name": "HN",
-          "score": 138,
-          "comments": 87,
+          "score": 349,
+          "comments": 199,
           "thread_url": "https://news.ycombinator.com/item?id=51139409"
+        }
+      ]
+    },
+    {
+      "id": "6fd0ce8d09ca124f",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "domain": "github.com",
+      "category": "Security",
+      "summary": "",
+      "tags": [
+        "security",
+        "story"
+      ],
+      "published_at": "2026-12-31T10:52:31.156-06:00",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 231,
+          "comments": 62,
+          "thread_url": "https://news.ycombinator.com/item?id=51143884"
+        },
+        {
+          "name": "lobste.rs",
+          "score": 25,
+          "comments": 4,
+          "thread_url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
         }
       ]
     },
@@ -287,56 +202,29 @@
       "sources": [
         {
           "name": "HN",
-          "score": 129,
-          "comments": 94,
+          "score": 195,
+          "comments": 137,
           "thread_url": "https://news.ycombinator.com/item?id=51139415"
         }
       ]
     },
     {
-      "id": "e012674e35269f48",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "domain": "orlp.net",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "compsci",
-        "story"
-      ],
-      "published_at": "2026-12-31T19:20:25Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 97,
-          "comments": 19,
-          "thread_url": "https://news.ycombinator.com/item?id=51137522"
-        },
-        {
-          "name": "lobste.rs",
-          "score": 5,
-          "comments": 0,
-          "thread_url": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
-        }
-      ]
-    },
-    {
-      "id": "HN-51139180",
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks",
-      "domain": "fil-c.org",
+      "id": "HN-51133521",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "domain": "dr-knz.net",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-31T21:41:33Z",
+      "published_at": "2026-12-31T14:51:14Z",
       "sources": [
         {
           "name": "HN",
-          "score": 92,
-          "comments": 3,
-          "thread_url": "https://news.ycombinator.com/item?id=51139180"
+          "score": 172,
+          "comments": 89,
+          "thread_url": "https://news.ycombinator.com/item?id=51133521"
         }
       ]
     },
@@ -354,154 +242,178 @@
       "sources": [
         {
           "name": "HN",
-          "score": 83,
-          "comments": 31,
+          "score": 167,
+          "comments": 48,
           "thread_url": "https://news.ycombinator.com/item?id=51139625"
         }
       ]
     },
     {
-      "id": "HN-51139488",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "domain": "bitslog.com",
+      "id": "HN-51143406",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "domain": "floodlightnews.org",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-31T22:13:04Z",
+      "published_at": "2027-01-01T05:54:22Z",
       "sources": [
         {
           "name": "HN",
-          "score": 71,
-          "comments": 8,
-          "thread_url": "https://news.ycombinator.com/item?id=51139488"
+          "score": 149,
+          "comments": 34,
+          "thread_url": "https://news.ycombinator.com/item?id=51143406"
         }
       ]
     },
     {
-      "id": "HN-51140488",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "domain": "news.ycombinator.com",
-      "category": "AI / ML",
+      "id": "HN-51104900",
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "domain": "aartaka.me",
+      "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-31T23:58:38Z",
+      "published_at": "2026-12-29T15:18:35Z",
       "sources": [
         {
           "name": "HN",
-          "score": 64,
-          "comments": 70,
-          "thread_url": "https://news.ycombinator.com/item?id=51140488"
+          "score": 130,
+          "comments": 62,
+          "thread_url": "https://news.ycombinator.com/item?id=51104900"
         }
       ]
     },
     {
-      "id": "5ccea1d19df1ab35",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "domain": "simonwillison.net",
-      "category": "AI / ML",
-      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on…",
+      "id": "4a4ba1aa3a2f7930",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "domain": "youtube.com",
+      "category": "Hardware",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
       "tags": [
-        "ai",
-        "generative-ai",
-        "grok",
-        "llm-release",
-        "llms",
-        "story",
-        "training-data",
-        "xai"
+        "Gadgets",
+        "Hardware",
+        "oura",
+        "ringconn",
+        "story"
       ],
-      "published_at": "2026-12-31T21:02:43+00:00",
+      "published_at": "2026-12-30T15:43:18+00:00",
       "sources": [
         {
           "name": "HN",
-          "score": 60,
-          "comments": 5,
-          "thread_url": "https://news.ycombinator.com/item?id=51140320"
+          "score": 129,
+          "comments": 112,
+          "thread_url": "https://news.ycombinator.com/item?id=51137210"
         },
         {
-          "name": "Simon Willison",
+          "name": "TechCrunch",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+          "thread_url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
         },
         {
           "name": "Techmeme",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p20#a261231p20"
+          "thread_url": "https://www.techmeme.com/261231/p23#a261231p23"
         }
       ]
     },
     {
-      "id": "HN-51138194",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "domain": "csb.gov",
-      "category": "Dev Tools",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-31T20:11:10Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 57,
-          "comments": 12,
-          "thread_url": "https://news.ycombinator.com/item?id=51138194"
-        }
-      ]
-    },
-    {
-      "id": "HN-51110311",
-      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-      "domain": "english.elpais.com",
+      "id": "HN-51136895",
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "domain": "henrikkarlsson.xyz",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-29T21:27:10Z",
+      "published_at": "2026-12-31T18:36:08Z",
       "sources": [
         {
           "name": "HN",
-          "score": 50,
-          "comments": 10,
-          "thread_url": "https://news.ycombinator.com/item?id=51110311"
+          "score": 120,
+          "comments": 13,
+          "thread_url": "https://news.ycombinator.com/item?id=51136895"
         }
       ]
     },
     {
-      "id": "HN-51105134",
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "domain": "atlasobscura.com",
+      "id": "81e0163d72d71505",
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "domain": "gavin.carothers.name",
+      "category": "Security",
+      "summary": "",
+      "tags": [
+        "security",
+        "story"
+      ],
+      "published_at": "2027-01-01T01:13:03Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 115,
+          "comments": 33,
+          "thread_url": "https://news.ycombinator.com/item?id=51141224"
+        },
+        {
+          "name": "lobste.rs",
+          "score": 4,
+          "comments": 3,
+          "thread_url": "https://lobste.rs/s/qythxe/keeping_ssh_keys_off_my_laptop"
+        }
+      ]
+    },
+    {
+      "id": "HN-51137603",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "domain": "keithbradnam.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-29T15:33:06Z",
+      "published_at": "2026-12-31T19:26:24Z",
       "sources": [
         {
           "name": "HN",
-          "score": 42,
-          "comments": 11,
-          "thread_url": "https://news.ycombinator.com/item?id=51105134"
+          "score": 101,
+          "comments": 127,
+          "thread_url": "https://news.ycombinator.com/item?id=51137603"
+        }
+      ]
+    },
+    {
+      "id": "HN-51133319",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "domain": "sciencealert.com",
+      "category": "Science",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-31T14:36:05Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 98,
+          "comments": 36,
+          "thread_url": "https://news.ycombinator.com/item?id=51133319"
         }
       ]
     },
     {
       "id": "HN-51140829",
-      "title": "The $25B Eigenvector [pdf]",
+      "title": "The $25B Eigenvector (2006) [pdf]",
       "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
       "domain": "rose-hulman.edu",
       "category": "Systems",
@@ -513,169 +425,270 @@
       "sources": [
         {
           "name": "HN",
-          "score": 37,
-          "comments": 11,
+          "score": 95,
+          "comments": 32,
           "thread_url": "https://news.ycombinator.com/item?id=51140829"
         }
       ]
     },
     {
-      "id": "HN-51140232",
-      "title": "Plaud – Cybersecurity Incident",
-      "url": "https://security.plaud.ai/notice",
-      "domain": "security.plaud.ai",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2026-12-31T23:32:05Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 30,
-          "comments": 9,
-          "thread_url": "https://news.ycombinator.com/item?id=51140232"
-        }
-      ]
-    },
-    {
-      "id": "HN-51102844",
-      "title": "Eliminating Dead Code: Strategies and Risks",
-      "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
-      "domain": "sei.cmu.edu",
+      "id": "HN-51139122",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "domain": "scitechdaily.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-29T12:45:45Z",
+      "published_at": "2026-12-31T21:37:17Z",
       "sources": [
         {
           "name": "HN",
-          "score": 20,
+          "score": 94,
           "comments": 10,
-          "thread_url": "https://news.ycombinator.com/item?id=51102844"
+          "thread_url": "https://news.ycombinator.com/item?id=51139122"
         }
       ]
     },
     {
-      "id": "HN-51140099",
-      "title": "Firecracker for macOS",
-      "url": "https://github.com/exoharness/firecracker-macos",
+      "id": "HN-51114427",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "domain": "apnews.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-30T04:35:53Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 68,
+          "comments": 25,
+          "thread_url": "https://news.ycombinator.com/item?id=51114427"
+        }
+      ]
+    },
+    {
+      "id": "HN-51142878",
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "domain": "autodidacts.io",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2027-01-01T04:28:53Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 66,
+          "comments": 15,
+          "thread_url": "https://news.ycombinator.com/item?id=51142878"
+        }
+      ]
+    },
+    {
+      "id": "HN-51128948",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix",
       "domain": "github.com",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2026-12-31T23:20:07Z",
+      "published_at": "2026-12-31T05:17:39Z",
       "sources": [
         {
           "name": "HN",
-          "score": 19,
-          "comments": 0,
-          "thread_url": "https://news.ycombinator.com/item?id=51140099"
+          "score": 61,
+          "comments": 10,
+          "thread_url": "https://news.ycombinator.com/item?id=51128948"
         }
       ]
     },
     {
-      "id": "HN-51141318",
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "domain": "broligarchy.substack.com",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2027-01-01T01:20:18Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 18,
-          "comments": 2,
-          "thread_url": "https://news.ycombinator.com/item?id=51141318"
-        }
-      ]
-    },
-    {
-      "id": "HN-51140979",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-      "domain": "nealstephenson.substack.com",
+      "id": "HN-51129161",
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "domain": "lwn.net",
       "category": "Systems",
       "summary": "",
       "tags": [
         "story"
       ],
-      "published_at": "2027-01-01T00:47:08Z",
+      "published_at": "2026-12-31T05:56:41Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 50,
+          "comments": 2,
+          "thread_url": "https://news.ycombinator.com/item?id=51129161"
+        }
+      ]
+    },
+    {
+      "id": "HN-51130173",
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "domain": "faroutmagazine.co.uk",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-31T08:51:18Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 49,
+          "comments": 3,
+          "thread_url": "https://news.ycombinator.com/item?id=51130173"
+        }
+      ]
+    },
+    {
+      "id": "HN-51124141",
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "domain": "dave.cheney.net",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-30T20:44:14Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 40,
+          "comments": 7,
+          "thread_url": "https://news.ycombinator.com/item?id=51124141"
+        }
+      ]
+    },
+    {
+      "id": "HN-51081370",
+      "title": "1950s television – 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "domain": "1950stelevision.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-28T03:33:53Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 37,
+          "comments": 10,
+          "thread_url": "https://news.ycombinator.com/item?id=51081370"
+        }
+      ]
+    },
+    {
+      "id": "HN-51144190",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "domain": "aaddrick.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2027-01-01T08:13:18Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 35,
+          "comments": 5,
+          "thread_url": "https://news.ycombinator.com/item?id=51144190"
+        }
+      ]
+    },
+    {
+      "id": "HN-51143447",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "domain": "henrygetz.github.io",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2027-01-01T06:00:27Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 31,
+          "comments": 1,
+          "thread_url": "https://news.ycombinator.com/item?id=51143447"
+        }
+      ]
+    },
+    {
+      "id": "HN-51108697",
+      "title": "\"Read Kierkegaard. and Flush.\"",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "domain": "oldster.substack.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-29T19:37:40Z",
+      "sources": [
+        {
+          "name": "HN",
+          "score": 28,
+          "comments": 2,
+          "thread_url": "https://news.ycombinator.com/item?id=51108697"
+        }
+      ]
+    },
+    {
+      "id": "HN-51103908",
+      "title": "First year of Paseo, and what's next",
+      "url": "https://paseo.sh/blog/first-year-of-paseo",
+      "domain": "paseo.sh",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "story"
+      ],
+      "published_at": "2026-12-29T14:07:57Z",
       "sources": [
         {
           "name": "HN",
           "score": 11,
-          "comments": 1,
-          "thread_url": "https://news.ycombinator.com/item?id=51140979"
+          "comments": 3,
+          "thread_url": "https://news.ycombinator.com/item?id=51103908"
         }
       ]
     },
     {
-      "id": "HN-51141396",
-      "title": "Interesting Research from 1926",
-      "url": "https://bcmullins.github.io/research-from-1926/",
-      "domain": "bcmullins.github.io",
-      "category": "Science",
+      "id": "lobste.rs-ejjfrn",
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "domain": "ignorethecode.net",
+      "category": "Systems",
       "summary": "",
       "tags": [
-        "story"
+        "linux",
+        "mac"
       ],
-      "published_at": "2027-01-01T01:27:11Z",
+      "published_at": "2026-12-31T16:35:04.681-06:00",
       "sources": [
         {
-          "name": "HN",
-          "score": 9,
-          "comments": 1,
-          "thread_url": "https://news.ycombinator.com/item?id=51141396"
-        }
-      ]
-    },
-    {
-      "id": "HN-51141341",
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://opengamemaster.com/",
-      "domain": "opengamemaster.com",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2027-01-01T01:22:38Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 7,
-          "comments": 2,
-          "thread_url": "https://news.ycombinator.com/item?id=51141341"
-        }
-      ]
-    },
-    {
-      "id": "HN-51141363",
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "domain": "vllm.ai",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "story"
-      ],
-      "published_at": "2027-01-01T01:24:45Z",
-      "sources": [
-        {
-          "name": "HN",
-          "score": 3,
-          "comments": 0,
-          "thread_url": "https://news.ycombinator.com/item?id=51141363"
+          "name": "lobste.rs",
+          "score": 38,
+          "comments": 12,
+          "thread_url": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux"
         }
       ]
     },
@@ -695,51 +708,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 37,
-          "comments": 36,
+          "score": 42,
+          "comments": 41,
           "thread_url": "https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-qudndk",
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
-      "domain": "just-use-rsa-4096-and-stop-caring.com",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "cryptography",
-        "security"
-      ],
-      "published_at": "2026-12-31T10:04:45.632-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 28,
-          "comments": 17,
-          "thread_url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-ejjfrn",
-      "title": "The Mac I Want is Linux",
-      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-      "domain": "ignorethecode.net",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "linux",
-        "mac"
-      ],
-      "published_at": "2026-12-31T16:35:04.681-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 20,
-          "comments": 4,
-          "thread_url": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux"
         }
       ]
     },
@@ -758,29 +729,30 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 25,
-          "comments": 1,
+          "score": 34,
+          "comments": 4,
           "thread_url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
         }
       ]
     },
     {
-      "id": "lobste.rs-0fidy2",
-      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "domain": "gnu.org",
-      "category": "AI / ML",
+      "id": "lobste.rs-qudndk",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "domain": "just-use-rsa-4096-and-stop-caring.com",
+      "category": "Security",
       "summary": "",
       "tags": [
-        "law"
+        "cryptography",
+        "security"
       ],
-      "published_at": "2026-12-31T01:19:44.707-06:00",
+      "published_at": "2026-12-31T10:04:45.632-06:00",
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 46,
-          "comments": 21,
-          "thread_url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by"
+          "score": 36,
+          "comments": 20,
+          "thread_url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
         }
       ]
     },
@@ -798,70 +770,9 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 28,
+          "score": 37,
           "comments": 0,
           "thread_url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-qx84tq",
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "domain": "fedia.io",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "security"
-      ],
-      "published_at": "2026-12-30T18:07:36.455-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 103,
-          "comments": 6,
-          "thread_url": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-0sdx8h",
-      "title": "Maybe We're All A Bit Liable?",
-      "url": "https://leejo.github.io/2026/12/31/liability/",
-      "domain": "leejo.github.io",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "security"
-      ],
-      "published_at": "2026-12-31T08:24:59.465-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 25,
-          "comments": 4,
-          "thread_url": "https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-szojpw",
-      "title": "Lobsters Interview with Doug Moen",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "domain": "alexalejandre.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "interview",
-        "person"
-      ],
-      "published_at": "2026-12-31T04:02:48.212-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 23,
-          "comments": 5,
-          "thread_url": "https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen"
         }
       ]
     },
@@ -881,9 +792,151 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 5,
-          "comments": 1,
+          "score": 13,
+          "comments": 3,
           "thread_url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-0fidy2",
+      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "domain": "gnu.org",
+      "category": "AI / ML",
+      "summary": "",
+      "tags": [
+        "law"
+      ],
+      "published_at": "2026-12-31T01:19:44.707-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 48,
+          "comments": 22,
+          "thread_url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-0sdx8h",
+      "title": "Maybe We're All A Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "domain": "leejo.github.io",
+      "category": "Security",
+      "summary": "",
+      "tags": [
+        "security"
+      ],
+      "published_at": "2026-12-31T08:24:59.465-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 29,
+          "comments": 6,
+          "thread_url": "https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-szojpw",
+      "title": "Lobsters Interview with Doug Moen",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "domain": "alexalejandre.com",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "interview",
+        "person"
+      ],
+      "published_at": "2026-12-31T04:02:48.212-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 25,
+          "comments": 6,
+          "thread_url": "https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-qx84tq",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "domain": "fedia.io",
+      "category": "Security",
+      "summary": "",
+      "tags": [
+        "security"
+      ],
+      "published_at": "2026-12-30T18:07:36.455-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 109,
+          "comments": 6,
+          "thread_url": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-yvvcny",
+      "title": "Cookies refreshed: RFC 10025",
+      "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+      "domain": "daniel.haxx.se",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "networking"
+      ],
+      "published_at": "2026-12-31T18:34:36.366-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 10,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-eh6zyr",
+      "title": "Contributing to Firefox in 2026",
+      "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+      "domain": "sajidanwar.com",
+      "category": "Web",
+      "summary": "",
+      "tags": [
+        "browsers",
+        "css"
+      ],
+      "published_at": "2026-12-31T15:55:45.074-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 5,
+          "comments": 2,
+          "thread_url": "https://lobste.rs/s/eh6zyr/contributing_firefox_2026"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-leains",
+      "title": "Ruby 4.1 changes",
+      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+      "domain": "rubyreferences.github.io",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "ruby"
+      ],
+      "published_at": "2026-12-31T12:26:15.522-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 13,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/leains/ruby_4_1_changes"
         }
       ]
     },
@@ -901,9 +954,112 @@
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 35,
+          "score": 39,
           "comments": 1,
           "thread_url": "https://lobste.rs/s/ousfca/permacomputing_101_2025"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-4exoau",
+      "title": "Supporting UTF-16/32 in ClickHouse",
+      "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+      "domain": "hp77-creator.github.io",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "databases"
+      ],
+      "published_at": "2027-01-01T00:57:35.729-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 1,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/4exoau/supporting_utf_16_32_clickhouse"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-wptag8",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+      "domain": "berthub.eu",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "culture",
+        "programming"
+      ],
+      "published_at": "2027-01-01T02:33:43.065-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 4,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-wxgxpq",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "domain": "orlp.net",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "compsci"
+      ],
+      "published_at": "2026-12-31T13:55:40.971-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 9,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-aosbir",
+      "title": "Meta: Should Lobsters allow LaTeX in comments?",
+      "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+      "domain": "lobste.rs",
+      "category": "Systems",
+      "summary": "",
+      "tags": [
+        "math",
+        "meta"
+      ],
+      "published_at": "2026-12-31T17:56:15.720-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 10,
+          "comments": 7,
+          "thread_url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
+        }
+      ]
+    },
+    {
+      "id": "lobste.rs-dfykch",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "domain": "youtube.com",
+      "category": "AI / ML",
+      "summary": "",
+      "tags": [
+        "ai",
+        "video"
+      ],
+      "published_at": "2026-12-31T10:59:06.664-06:00",
+      "sources": [
+        {
+          "name": "lobste.rs",
+          "score": 10,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
         }
       ]
     },
@@ -929,26 +1085,6 @@
       ]
     },
     {
-      "id": "lobste.rs-yvvcny",
-      "title": "Cookies refreshed: RFC 10025",
-      "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
-      "domain": "daniel.haxx.se",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "networking"
-      ],
-      "published_at": "2026-12-31T18:34:36.366-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 4,
-          "comments": 0,
-          "thread_url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025"
-        }
-      ]
-    },
-    {
       "id": "lobste.rs-iylyjo",
       "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
@@ -966,47 +1102,6 @@
           "score": 100,
           "comments": 16,
           "thread_url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-dfykch",
-      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
-      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-      "domain": "youtube.com",
-      "category": "AI / ML",
-      "summary": "",
-      "tags": [
-        "ai",
-        "video"
-      ],
-      "published_at": "2026-12-31T10:59:06.664-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 7,
-          "comments": 0,
-          "thread_url": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-leains",
-      "title": "Ruby 4.1 changes",
-      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
-      "domain": "rubyreferences.github.io",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "ruby"
-      ],
-      "published_at": "2026-12-31T12:26:15.522-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 7,
-          "comments": 0,
-          "thread_url": "https://lobste.rs/s/leains/ruby_4_1_changes"
         }
       ]
     },
@@ -1031,126 +1126,24 @@
       ]
     },
     {
-      "id": "lobste.rs-aosbir",
-      "title": "Meta: Should Lobsters allow LaTeX in comments?",
-      "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
-      "domain": "lobste.rs",
+      "id": "lobste.rs-cdtviq",
+      "title": "Bracket Abstraction over Combinator Graphs",
+      "url": "https://www.krook.dev/posts/graphbracket/post.html",
+      "domain": "krook.dev",
       "category": "Systems",
       "summary": "",
       "tags": [
-        "math",
-        "meta"
-      ],
-      "published_at": "2026-12-31T17:56:15.720-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 6,
-          "comments": 5,
-          "thread_url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-eh6zyr",
-      "title": "Contributing to Firefox in 2026",
-      "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
-      "domain": "sajidanwar.com",
-      "category": "Web",
-      "summary": "",
-      "tags": [
-        "browsers",
-        "css"
-      ],
-      "published_at": "2026-12-31T15:55:45.074-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 2,
-          "comments": 1,
-          "thread_url": "https://lobste.rs/s/eh6zyr/contributing_firefox_2026"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-pos6bh",
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "domain": "csrc.nist.gov",
-      "category": "Security",
-      "summary": "",
-      "tags": [
-        "cryptography",
-        "security"
-      ],
-      "published_at": "2026-12-30T18:47:14.908-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 17,
-          "comments": 11,
-          "thread_url": "https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-erkoqx",
-      "title": "Drawing 2D SDFs as if they were vector shapes",
-      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
-      "domain": "hugodaniel.com",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "graphics",
-        "math"
-      ],
-      "published_at": "2026-12-30T16:52:05.418-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 16,
-          "comments": 7,
-          "thread_url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-k5ermq",
-      "title": "Where to find me",
-      "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
-      "domain": "fasterthanli.me",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
-        "culture"
-      ],
-      "published_at": "2026-12-31T06:34:56.172-06:00",
-      "sources": [
-        {
-          "name": "lobste.rs",
-          "score": 16,
-          "comments": 10,
-          "thread_url": "https://lobste.rs/s/k5ermq/where_find_me"
-        }
-      ]
-    },
-    {
-      "id": "lobste.rs-i7fvar",
-      "title": "What's under VLC's Santa Hat?",
-      "url": "https://priyavr.at/blog/vlc-santa-hat/",
-      "domain": "priyavr.at",
-      "category": "Systems",
-      "summary": "",
-      "tags": [
+        "haskell",
+        "plt",
         "programming"
       ],
-      "published_at": "2026-12-30T19:31:20.893-06:00",
+      "published_at": "2026-12-31T09:54:12.325-06:00",
       "sources": [
         {
           "name": "lobste.rs",
-          "score": 16,
-          "comments": 2,
-          "thread_url": "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat"
+          "score": 7,
+          "comments": 0,
+          "thread_url": "https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator"
         }
       ]
     },
@@ -1291,20 +1284,16 @@
       ]
     },
     {
-      "id": "4e19915ce51e462a",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "domain": "wired.com",
+      "id": "Ars Technica-https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "domain": "arstechnica.com",
       "category": "Business",
       "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
       "tags": [
-        "Business",
-        "EXPIRED/TIRED/WIRED 2026",
-        "Expired/Tired/WIRED",
         "Features",
         "Kalshi",
         "Policy",
-        "Stock Market",
         "cftc",
         "event contracts",
         "polymarket",
@@ -1318,12 +1307,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
-        },
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/"
         }
       ]
     },
@@ -1642,7 +1625,7 @@
       ]
     },
     {
-      "id": "0757314c2d4d6772",
+      "id": "804b2da9241521e5",
       "title": "Trump Signs 16-Year Ban On Chinese Vehicles",
       "url": "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "domain": "yro.slashdot.org",
@@ -1675,6 +1658,12 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+        },
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/270101/p3#a270101p3"
         },
         {
           "name": "TechSpot",
@@ -2024,36 +2013,6 @@
       ]
     },
     {
-      "id": "ac6ef675f1ac3933",
-      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
-      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-      "domain": "zdnet.com",
-      "category": "Hardware",
-      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "tags": [
-        "Gadgets",
-        "Hardware",
-        "Wearables",
-        "oura",
-        "ringconn"
-      ],
-      "published_at": "2026-12-30T15:00:13+00:00",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
-        },
-        {
-          "name": "ZDNet",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/"
-        }
-      ]
-    },
-    {
       "id": "TechCrunch-https://techcrunch.com/?p=3134048",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -2099,325 +2058,319 @@
       ]
     },
     {
-      "id": "Wired-6b2177e5d6a7be2940afac5c",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+      "id": "Wired-67252234563a280b6ad5ef8d",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
       "domain": "wired.com",
       "category": "Systems",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
       "tags": [
-        "Apps",
-        "Change",
-        "Fresh Start",
+        "Coupons",
         "Gear",
-        "Gear / How To and Advice",
-        "Gear / Products / Apps",
-        "algorithms",
-        "new years",
-        "smartphones"
-      ],
-      "published_at": "2026-12-31T12:00:00+00:00",
-      "sources": [
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
-        }
-      ]
-    },
-    {
-      "id": "Wired-6b241e0a4d44304aedfa0f2d",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "domain": "wired.com",
-      "category": "Systems",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "tags": [
-        "Gear",
-        "Gear / Products",
-        "Gear / Products / Computers",
-        "Gear / Products / Gaming",
-        "Gear / Reviews",
-        "Product Review",
-        "Razer",
-        "Reviews",
         "Shopping",
-        "mice",
-        "review"
+        "coupons"
       ],
-      "published_at": "2026-12-31T11:30:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/review/razer-basilisk-v4-pro/"
+          "thread_url": "https://www.wired.com/story/canon-promo-code/"
         }
       ]
     },
     {
-      "id": "Wired-6b22c3cfe6d11089c363452f",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
+      "id": "Wired-69f4cdc2c54e28406496ce9b",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
       "domain": "wired.com",
       "category": "Systems",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
       "tags": [
-        "Clear the Air",
+        "Coupons",
         "Gear",
-        "Gear / Buying Guides",
-        "Gear / Products / Home",
-        "air improvement",
-        "air purifier",
-        "air quality",
-        "home",
-        "household",
-        "smart home"
-      ],
-      "published_at": "2026-12-31T11:30:00+00:00",
-      "sources": [
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/best-air-purifiers/"
-        }
-      ]
-    },
-    {
-      "id": "Wired-6b23fbcb6e5e465856400484",
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "domain": "wired.com",
-      "category": "Systems",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "tags": [
-        "Gear",
-        "Gear / Products / Audio",
-        "Gear / Products / Headphones",
-        "Gear / Reviews",
-        "Headphones",
-        "Latest Fit",
-        "Reviews",
+        "Gear / Deals",
         "Shopping",
-        "review",
-        "wireless earbuds"
+        "coupons"
       ],
-      "published_at": "2026-12-31T11:15:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/"
+          "thread_url": "https://www.wired.com/story/columbia-promo-code/"
         }
       ]
     },
     {
-      "id": "Wired-6b171283657d4c5ba35b29ae",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "domain": "wired.com",
-      "category": "AI / ML",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "tags": [
-        "EXPIRED/TIRED/WIRED 2026",
-        "Expired/Tired/WIRED",
-        "Gear",
-        "Jensen Huang",
-        "OpenAI",
-        "artificial intelligence",
-        "quiz"
-      ],
-      "published_at": "2026-12-31T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/"
-        }
-      ]
-    },
-    {
-      "id": "Wired-6b19c5138d6dde7708488c4e",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "domain": "wired.com",
-      "category": "AI / ML",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "tags": [
-        "AI safety",
-        "Hospitals",
-        "Listen Up",
-        "Science",
-        "Science / Health",
-        "The Conversation",
-        "artificial intelligence",
-        "health care",
-        "medicine",
-        "public health",
-        "voice recognition"
-      ],
-      "published_at": "2026-12-31T10:30:00+00:00",
-      "sources": [
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
-        }
-      ]
-    },
-    {
-      "id": "Wired-68af39ecdc2b7c62afa16f5f",
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
+      "id": "Wired-674752c56e8c795eaf0c88ef",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
       "domain": "wired.com",
       "category": "Systems",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
       "tags": [
-        "Buying Guide",
+        "Coupons",
         "Gear",
-        "Gear / Products / Cameras",
-        "Photography",
         "Shopping",
-        "Travel",
-        "buying guides",
-        "cameras",
-        "outdoors"
+        "coupons"
       ],
-      "published_at": "2026-12-31T10:15:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/gallery/best-travel-cameras/"
+          "thread_url": "https://www.wired.com/story/peacock-promo-code/"
         }
       ]
     },
     {
-      "id": "Wired-6b2abea93c218245b3bfff7e",
-      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+      "id": "Wired-6900e13d340cdaa92bb7d0c9",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
       "domain": "wired.com",
       "category": "Systems",
-      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
       "tags": [
-        "Buying Guide",
-        "Cellphones",
+        "Coupons",
         "Gear",
-        "Gear / Buying Guides",
-        "Gear / Products / Phones",
-        "Mobile",
+        "Gear / Deals",
         "Shopping",
-        "T-Mobile",
-        "Verizon",
-        "at&t",
-        "buying guides",
-        "carriers",
-        "cell networks",
-        "phones",
-        "smartphones",
-        "telecoms"
+        "coupons"
       ],
-      "published_at": "2026-12-31T10:01:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/gallery/best-mobile-phone-carrier/"
+          "thread_url": "https://www.wired.com/story/google-workspace-promo-code/"
         }
       ]
     },
     {
-      "id": "Wired-6b1ae4a0389c65409805e81e",
-      "title": "The QR Code Backlash Is Back",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-      "domain": "wired.com",
-      "category": "Security",
-      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "tags": [
-        "Advertising",
-        "Paper, Please",
-        "Security",
-        "Security / Security Advice",
-        "ad-targeting",
-        "cybersecurity",
-        "data privacy",
-        "hacking",
-        "privacy",
-        "security",
-        "surveillance"
-      ],
-      "published_at": "2026-12-31T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "Wired",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.wired.com/story/the-qr-code-backlash-is-back/"
-        }
-      ]
-    },
-    {
-      "id": "Wired-6b19bed110ed784e464d0a5a",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "id": "Wired-68a74f4bac61cbbb255166f7",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
       "domain": "wired.com",
       "category": "Systems",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
       "tags": [
+        "Coupons",
         "Gear",
-        "Gear / Buying Guides",
-        "Gear / Products / Home",
+        "Gear / Deals",
         "Shopping",
-        "Suck It",
-        "Vacuums",
-        "buying guides",
-        "cleaning",
-        "home",
-        "household",
-        "robot vacuum"
+        "coupons"
       ],
-      "published_at": "2026-12-30T11:30:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/story/best-pet-hair-vacuums/"
+          "thread_url": "https://www.wired.com/story/paramount-plus-coupon-code/"
         }
       ]
     },
     {
-      "id": "Wired-6b29b65aef27ba64cbf25579",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "id": "Wired-67367a3b42e45bb4956a0b38",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
       "domain": "wired.com",
-      "category": "Science",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "category": "Systems",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
       "tags": [
-        "Donald Trump",
-        "Pentagon",
-        "Politics",
-        "Science",
-        "Science / Space",
-        "Still Searching",
-        "UFOs",
-        "aliens",
-        "department of defense"
+        "Coupons",
+        "Gear",
+        "Shopping",
+        "coupons"
       ],
-      "published_at": "2026-12-30T11:30:00+00:00",
+      "published_at": "2027-01-01T06:00:00+00:00",
       "sources": [
         {
           "name": "Wired",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/"
+          "thread_url": "https://www.wired.com/story/bh-photo-coupon/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-674f80033ffc1b7f03c85b6b",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/chewy-promo-code/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-67119320efb17e0b0a750c63",
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Gear / Deals",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/dell-coupon-code/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-6740c6ad29e1604c90f59b4f",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/doordash-promo-code/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-682755a99198909d2f7f6652",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/home-depot-promo-code/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-67897e3548630cbedf000850",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Gear / Deals",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/turbotax-coupon/"
+        }
+      ]
+    },
+    {
+      "id": "Wired-6ac91b895442f8c22c4a842f",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "domain": "wired.com",
+      "category": "Systems",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "tags": [
+        "Coupons",
+        "Gear",
+        "Gear / Deals",
+        "Shopping",
+        "coupons"
+      ],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wired",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.wired.com/story/disney-plus-discounts/"
+        }
+      ]
+    },
+    {
+      "id": "1dee5eca0e60fc3f",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "domain": "engadget.com",
+      "category": "Hardware",
+      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+      "tags": [
+        "Data Centers",
+        "Pro",
+        "Space",
+        "Tech Industry"
+      ],
+      "published_at": "2026-12-31T18:10:58+00:00",
+      "sources": [
+        {
+          "name": "Engadget",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+        },
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity"
+        },
+        {
+          "name": "Tom's Hardware",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
         }
       ]
     },
@@ -2525,15 +2478,13 @@
       ]
     },
     {
-      "id": "87cf7c408cf3d0d0",
+      "id": "9d00901452bf77fb",
       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
       "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
       "domain": "engadget.com",
-      "category": "Science",
+      "category": "Systems",
       "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
       "tags": [
-        "Health",
-        "Neuroscience",
         "News",
         "Social Media"
       ],
@@ -2546,16 +2497,16 @@
           "thread_url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
         },
         {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/270101/p1#a270101p1"
+        },
+        {
           "name": "TechSpot",
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.techspot.com/news/115188-judge-denies-google-meta-tiktok-request-block-california.html"
-        },
-        {
-          "name": "Live Science",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.livescience.com/health/neuroscience/spontaneous-thought-may-rest-on-special-ripples-of-brain-activity-but-scientists-worry-that-social-media-undermines-them"
         }
       ]
     },
@@ -2649,28 +2600,49 @@
       ]
     },
     {
-      "id": "13b555377baa98ca",
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "domain": "engadget.com",
+      "id": "The Register-https://www.theregister.com/a/5313280",
+      "title": "The rise of the alt AI accelerators",
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "domain": "theregister.com",
       "category": "AI / ML",
-      "summary": "Anthropic has yet to publicly comment on the allegations.",
+      "summary": "Nothing like a GPU shortage to focus minds and open pockets",
       "tags": [
-        "AI"
+        "hpc"
       ],
-      "published_at": "2026-12-30T18:56:55+00:00",
+      "published_at": "2027-01-01T09:14:00+00:00",
       "sources": [
         {
-          "name": "Engadget",
+          "name": "The Register",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+          "thread_url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
+        }
+      ]
+    },
+    {
+      "id": "66457cd7dab232ea",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+      "domain": "theregister.com",
+      "category": "Systems",
+      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+      "tags": [
+        "Linux",
+        "os platforms"
+      ],
+      "published_at": "2026-12-30T19:00:03+00:00",
+      "sources": [
+        {
+          "name": "The Register",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731"
         },
         {
-          "name": "Daring Fireball",
+          "name": "ZDNet",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3"
+          "thread_url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/"
         }
       ]
     },
@@ -2822,18 +2794,14 @@
       ]
     },
     {
-      "id": "eaf321d6453fdd5f",
-      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "domain": "hackaday.com",
-      "category": "Hardware",
+      "id": "f426b027bd05bfc2",
+      "title": "Microsoft Windows woefully behind the times at keeping time",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+      "domain": "theregister.com",
+      "category": "Systems",
       "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
       "tags": [
-        "Retrocomputing",
-        "leak",
-        "microsoft",
-        "offbeat",
-        "windows 3.1"
+        "offbeat"
       ],
       "published_at": "2026-12-31T11:33:00+00:00",
       "sources": [
@@ -2842,12 +2810,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
-        },
-        {
-          "name": "Hackaday",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/"
         },
         {
           "name": "TechSpot",
@@ -2894,58 +2856,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
-        }
-      ]
-    },
-    {
-      "id": "5ceebdc642413fca",
-      "title": "Bringing old OSes back to life on modern hardware",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "domain": "theregister.com",
-      "category": "Hardware",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "tags": [
-        "on-prem"
-      ],
-      "published_at": "2026-12-30T20:01:59+00:00",
-      "sources": [
-        {
-          "name": "The Register",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633"
-        },
-        {
-          "name": "Phoronix",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection"
-        }
-      ]
-    },
-    {
-      "id": "1a59ffc00cc80188",
-      "title": "SpaceX unveils plans to sling satellites at the Moon",
-      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
-      "domain": "theregister.com",
-      "category": "Science",
-      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
-      "tags": [
-        "science"
-      ],
-      "published_at": "2026-12-30T15:26:56+00:00",
-      "sources": [
-        {
-          "name": "The Register",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627"
-        },
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p19#a261231p19"
         }
       ]
     },
@@ -3002,26 +2912,6 @@
       ]
     },
     {
-      "id": "ZDNet-1488061",
-      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
-      "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
-      "domain": "zdnet.com",
-      "category": "Systems",
-      "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
-      "tags": [
-        "Linux"
-      ],
-      "published_at": "2026-12-30T19:00:03+00:00",
-      "sources": [
-        {
-          "name": "ZDNet",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/"
-        }
-      ]
-    },
-    {
       "id": "ZDNet-1488251",
       "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
       "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
@@ -3058,6 +2948,26 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ZDNet-1478050",
+      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
+      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "domain": "zdnet.com",
+      "category": "Systems",
+      "summary": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
+      "tags": [
+        "Wearables"
+      ],
+      "published_at": "2026-12-30T15:00:13+00:00",
+      "sources": [
+        {
+          "name": "ZDNet",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/"
         }
       ]
     },
@@ -3162,6 +3072,32 @@
       ]
     },
     {
+      "id": "2034fbebd9a40507",
+      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+      "domain": "phoronix.com",
+      "category": "Systems",
+      "summary": "Got a Ryzen chip from Zen 1 to Zen 4? Linux 7.5 will free up memory as much as 8% faster by removing code rather than adding to it.",
+      "tags": [
+        "Pro"
+      ],
+      "published_at": "2027-01-01T00:48:02+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/pro/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older-ryzen-chips-faster-on-linux"
+        },
+        {
+          "name": "Phoronix",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR"
+        }
+      ]
+    },
+    {
       "id": "TechRadar-JQfCv8azkhGAgHyGYoV44o",
       "title": "Waze has hidden codes that you can use to tweak parts of the app",
       "url": "https://www.techradar.com/computing/websites-apps/waze-has-hidden-codes-that-you-can-use-to-tweak-parts-of-the-app-including-a-live-gps-coordinate-overlay",
@@ -3224,27 +3160,6 @@
       ]
     },
     {
-      "id": "TechRadar-pBSiVJeEkEXggrMxrfH4xF",
-      "title": "Quordle hints and answers for Friday, January 1 (game #1803)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027",
-      "domain": "techradar.com",
-      "category": "Systems",
-      "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-      "tags": [
-        "Gaming",
-        "Puzzles"
-      ],
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027"
-        }
-      ]
-    },
-    {
       "id": "TechRadar-VfDjktFyhjUS72gZfMhKoB",
       "title": "NYT Connections hints and answers for Friday, January 1 (game #1300)",
       "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-1-january-2027",
@@ -3262,6 +3177,27 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-1-january-2027"
+        }
+      ]
+    },
+    {
+      "id": "TechRadar-pBSiVJeEkEXggrMxrfH4xF",
+      "title": "Quordle hints and answers for Friday, January 1 (game #1803)",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027",
+      "domain": "techradar.com",
+      "category": "Systems",
+      "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+      "tags": [
+        "Gaming",
+        "Puzzles"
+      ],
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027"
         }
       ]
     },
@@ -3313,34 +3249,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/"
-        }
-      ]
-    },
-    {
-      "id": "79453ff79015f9a3",
-      "title": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity",
-      "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
-      "domain": "techradar.com",
-      "category": "Hardware",
-      "summary": "China's 34GW AI data center expansion in Inner Mongolia faces electricity delivery constraints, despite enormous regional generation capacity and renewable resources.",
-      "tags": [
-        "Data Centers",
-        "Pro",
-        "Tech Industry"
-      ],
-      "published_at": "2026-12-31T18:10:58+00:00",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity"
-        },
-        {
-          "name": "Tom's Hardware",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
         }
       ]
     },
@@ -3414,25 +3322,42 @@
       ]
     },
     {
-      "id": "TechRadar-2AC7UCAR7mPEG3DyzL4tuG",
-      "title": "How to watch United Cup 2027 for FREE: Live Streams & TV Channels for Team Tennis Tournament, Schedule, Preview",
-      "url": "https://www.techradar.com/entertainment/tennis/united-cup-2027-free-team-tennis-tournament",
-      "domain": "techradar.com",
+      "id": "Slashdot-https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Scientists Turned Fish Cells Into Lasers",
+      "url": "https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "domain": "science.slashdot.org",
       "category": "Systems",
-      "summary": "Watch streams from the United Cup 2027, including FREE options, as the mixed team tournament starts the year – tennis TV channels, broadcasters and streams.",
+      "summary": "An anonymous reader quotes a report from Ars Technica: Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times -- the first example of a biolaser cavity within the animal…",
       "tags": [
-        "Entertainment",
-        "How to Watch",
-        "How to Watch Sport",
-        "How to Watch Tennis"
+        "science"
       ],
-      "published_at": "2026-12-31T20:00:00+00:00",
+      "published_at": "2027-01-01T08:00:00+00:00",
       "sources": [
         {
-          "name": "TechRadar",
+          "name": "Slashdot",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.techradar.com/entertainment/tennis/united-cup-2027-free-team-tennis-tournament"
+          "thread_url": "https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+        }
+      ]
+    },
+    {
+      "id": "Slashdot-https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "You'll Need To Update Your Phone More Often Now",
+      "url": "https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "domain": "tech.slashdot.org",
+      "category": "AI / ML",
+      "summary": "An anonymous reader quotes a report from Wired: Updating your phone can be annoying. It's about to get worse -- and you have AI to blame. In June, Apple admitted AI is forcing it to shorten the time between the discovery of security…",
+      "tags": [
+        "ai"
+      ],
+      "published_at": "2027-01-01T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Slashdot",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now?utm_source=rss1.0mainlinkanon&utm_medium=feed"
         }
       ]
     },
@@ -3594,60 +3519,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://yro.slashdot.org/story/26/12/30/0254205/china-expands-ban-on-bitcoin-mining-machines?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-        }
-      ]
-    },
-    {
-      "id": "53ab658fdd67f5f0",
-      "title": "Math's 'Grand Unified Theory' May Be Partly Solved",
-      "url": "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "domain": "science.slashdot.org",
-      "category": "AI / ML",
-      "summary": "An anonymous reader quotes a report from Scientific American: An anonymous GitHub user who employed artificial intelligence has posted a claimed proof of an unprecedented swath of the Langlands program. This program is an expansive set of…",
-      "tags": [
-        "AI",
-        "Mathematics",
-        "math"
-      ],
-      "published_at": "2026-12-29T15:15:00+00:00",
-      "sources": [
-        {
-          "name": "Slashdot",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-        },
-        {
-          "name": "New Scientist",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-        },
-        {
-          "name": "Scientific American",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
-        }
-      ]
-    },
-    {
-      "id": "Slashdot-https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "Signal's Meredith Whittaker Warns AI Could End Private Messaging Within Two Years",
-      "url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "domain": "it.slashdot.org",
-      "category": "Security",
-      "summary": "Signal Foundation President Meredith Whittaker warned in an interview with The Verge that Signal and other messaging apps could lose their ability to provide \"meaningful privacy\" within a year or two if tech companies continue integrating…",
-      "tags": [
-        "encryption"
-      ],
-      "published_at": "2026-12-30T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "Slashdot",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed"
         }
       ]
     },
@@ -4355,20 +4226,62 @@
       ]
     },
     {
-      "id": "Techmeme-https://www.techmeme.com/261231/p23#a261231p23",
-      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
-      "url": "https://www.techmeme.com/261231/p23#a261231p23",
-      "domain": "techmeme.com",
-      "category": "Systems",
-      "summary": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today…",
+      "id": "e102b12e16abb91e",
+      "title": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
+      "domain": "nytimes.com",
+      "category": "AI / ML",
+      "summary": "Cade Metz / New York Times : Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems — - - 1.2k — This fall, researchers inside OpenAI…",
       "tags": [],
-      "published_at": "2026-12-31T23:00:45+00:00",
+      "published_at": "2026-12-30T22:30:23+00:00",
       "sources": [
         {
           "name": "Techmeme",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p23#a261231p23"
+          "thread_url": "https://www.techmeme.com/270101/p4#a270101p4"
+        },
+        {
+          "name": "Daring Fireball",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3"
+        }
+      ]
+    },
+    {
+      "id": "Techmeme-https://www.techmeme.com/261231/p27#a261231p27",
+      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "url": "https://www.techmeme.com/261231/p27#a261231p27",
+      "domain": "techmeme.com",
+      "category": "AI / ML",
+      "summary": "@anthropicai : Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices — Hi, I am Rahul Patil and I lead engineering here at…",
+      "tags": [],
+      "published_at": "2027-01-01T04:15:02+00:00",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261231/p27#a261231p27"
+        }
+      ]
+    },
+    {
+      "id": "Techmeme-https://www.techmeme.com/261231/p26#a261231p26",
+      "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+      "url": "https://www.techmeme.com/261231/p26#a261231p26",
+      "domain": "techmeme.com",
+      "category": "Systems",
+      "summary": "Symbolic Software : Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat — We reverse engineered WhatsApp for Mac (27.1.19) and found…",
+      "tags": [],
+      "published_at": "2027-01-01T03:55:00+00:00",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.techmeme.com/261231/p26#a261231p26"
         }
       ]
     },
@@ -4391,71 +4304,20 @@
       ]
     },
     {
-      "id": "a1f78901462eb3cc",
-      "title": "I Agree With This Part: ‘Humans Are So Stupid’",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
-      "domain": "nytimes.com",
+      "id": "Techmeme-https://www.techmeme.com/261231/p20#a261231p20",
+      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+      "url": "https://www.techmeme.com/261231/p20#a261231p20",
+      "domain": "techmeme.com",
       "category": "Hardware",
-      "summary": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang…",
-      "tags": [
-        "Artificial Intelligence",
-        "Tech Industry"
-      ],
-      "published_at": "2026-12-30T00:22:22+00:00",
-      "sources": [
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p18#a261231p18"
-        },
-        {
-          "name": "Daring Fireball",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd"
-        },
-        {
-          "name": "Tom's Hardware",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
-        }
-      ]
-    },
-    {
-      "id": "Techmeme-https://www.techmeme.com/261231/p17#a261231p17",
-      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
-      "url": "https://www.techmeme.com/261231/p17#a261231p17",
-      "domain": "techmeme.com",
-      "category": "AI / ML",
-      "summary": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up…",
+      "summary": "SpaceX Super Intelligence : SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier…",
       "tags": [],
-      "published_at": "2026-12-31T19:35:01+00:00",
+      "published_at": "2026-12-31T21:02:43+00:00",
       "sources": [
         {
           "name": "Techmeme",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p17#a261231p17"
-        }
-      ]
-    },
-    {
-      "id": "Techmeme-https://www.techmeme.com/261231/p15#a261231p15",
-      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
-      "url": "https://www.techmeme.com/261231/p15#a261231p15",
-      "domain": "techmeme.com",
-      "category": "AI / ML",
-      "summary": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics — Picture a careful developer working inside a…",
-      "tags": [],
-      "published_at": "2026-12-31T19:10:01+00:00",
-      "sources": [
-        {
-          "name": "Techmeme",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.techmeme.com/261231/p15#a261231p15"
+          "thread_url": "https://www.techmeme.com/261231/p20#a261231p20"
         }
       ]
     },
@@ -4550,6 +4412,33 @@
       ]
     },
     {
+      "id": "b26466d044e236f5",
+      "title": "I Agree With This Part: ‘Humans Are So Stupid’",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
+      "domain": "nytimes.com",
+      "category": "Hardware",
+      "summary": "Cade Metz, reporting for The New York Times: But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. Speaking to a room filled with start-up founders, Mr…",
+      "tags": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "published_at": "2026-12-30T00:22:22+00:00",
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd"
+        },
+        {
+          "name": "Tom's Hardware",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+        }
+      ]
+    },
+    {
       "id": "Daring Fireball-tag:daringfireball.net,2026:/linked//6.43861",
       "title": "You Can’t Reorder StandBy Faces, Either",
       "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
@@ -4623,10 +4512,10 @@
     },
     {
       "id": "3e85f35e3f16409a",
-      "title": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
-      "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
-      "domain": "daringfireball.net",
-      "category": "AI / ML",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "domain": "tomshardware.com",
+      "category": "Hardware",
       "summary": "Anthropic’s entire founding premise is that only they – the high priests in the Cult of Claude – can save humanity from godlike AI that could destroy us. But they can’t even tackle terms-of-service-breaking use of their own software…",
       "tags": [
         "Artificial Intelligence",
@@ -5312,24 +5201,6 @@
       ]
     },
     {
-      "id": "Phoronix-https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
-      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
-      "domain": "phoronix.com",
-      "category": "Systems",
-      "summary": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of…",
-      "tags": [],
-      "published_at": "2027-01-01T00:48:02+00:00",
-      "sources": [
-        {
-          "name": "Phoronix",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR"
-        }
-      ]
-    },
-    {
       "id": "0ebd0071395eea59",
       "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
       "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
@@ -5390,6 +5261,45 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.phoronix.com/news/Debian-On-Fuchsia"
+        }
+      ]
+    },
+    {
+      "id": "459a17e868e93cc4",
+      "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+      "url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+      "domain": "phoronix.com",
+      "category": "AI / ML",
+      "summary": "While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware…",
+      "tags": [
+        "AI",
+        "API",
+        "ChatGPT",
+        "Claude Code",
+        "Codex",
+        "Fable 5.2",
+        "Featured",
+        "GPT-6.3 Astra",
+        "Gemini Neon",
+        "Hardware",
+        "News",
+        "Opus 5.5",
+        "Opus 5.6",
+        "Sticky"
+      ],
+      "published_at": "2026-12-31T11:59:23+00:00",
+      "sources": [
+        {
+          "name": "Phoronix",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection"
+        },
+        {
+          "name": "Wccftech",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/"
         }
       ]
     },
@@ -5548,6 +5458,24 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.phoronix.com/news/EndeavourOS-Triton"
+        }
+      ]
+    },
+    {
+      "id": "LWN.net-https://lwn.net/Articles/1117144/",
+      "title": "Niri 26.12 released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "domain": "lwn.net",
+      "category": "Systems",
+      "summary": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for…",
+      "tags": [],
+      "published_at": "2026-12-31T14:17:58+00:00",
+      "sources": [
+        {
+          "name": "LWN.net",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://lwn.net/Articles/1117144/"
         }
       ]
     },
@@ -5970,6 +5898,30 @@
       ]
     },
     {
+      "id": "Stack Overflow Blog-062c06ad-6b05-4fb2-a120-3b2ba5fa5be0",
+      "title": "Engineering coffee orders over GraphQL",
+      "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+      "domain": "stackoverflow.blog",
+      "category": "Dev Tools",
+      "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+      "tags": [
+        "platform-engineering",
+        "podcast",
+        "running-software",
+        "se-stackoverflow",
+        "se-tech"
+      ],
+      "published_at": "2027-01-01T05:40:00+00:00",
+      "sources": [
+        {
+          "name": "Stack Overflow Blog",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"
+        }
+      ]
+    },
+    {
       "id": "Stack Overflow Blog-602411dd-1e31-480f-ac4b-4e848139a591",
       "title": "Why demand for code is infinite: How AI creates more developer jobs",
       "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
@@ -6237,25 +6189,27 @@
       ]
     },
     {
-      "id": "Stack Overflow Blog-ba330a23-206f-4b81-a389-1f46dd98d53c",
-      "title": "Can physics fix your LLM's hallucinations?",
-      "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
-      "domain": "stackoverflow.blog",
+      "id": "InfoQ-https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "domain": "infoq.com",
       "category": "AI / ML",
-      "summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
+      "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a…",
       "tags": [
-        "ai",
-        "podcast",
-        "se-stackoverflow",
-        "se-tech"
+        "AI Security",
+        "DevOps",
+        "Development",
+        "Info Stealer",
+        "Security Incident",
+        "news"
       ],
-      "published_at": "2026-12-22T05:40:00+00:00",
+      "published_at": "2027-01-01T08:08:00+00:00",
       "sources": [
         {
-          "name": "Stack Overflow Blog",
+          "name": "InfoQ",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"
+          "thread_url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
         }
       ]
     },
@@ -6551,32 +6505,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-        }
-      ]
-    },
-    {
-      "id": "InfoQ-https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
-      "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "domain": "infoq.com",
-      "category": "Dev Tools",
-      "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and…",
-      "tags": [
-        "Development",
-        "MacOS",
-        "Mobile",
-        "Structured Concurrency",
-        "Swift",
-        "article",
-        "iOS"
-      ],
-      "published_at": "2026-12-30T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "InfoQ",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
         }
       ]
     },
@@ -9167,7 +9095,7 @@
       "category": "Systems",
       "summary": "",
       "tags": [],
-      "published_at": "2027-01-01T02:08:31+00:00",
+      "published_at": "2027-01-01T09:56:03+00:00",
       "sources": [
         {
           "name": "Google Cloud",
@@ -9185,7 +9113,7 @@
       "category": "Systems",
       "summary": "",
       "tags": [],
-      "published_at": "2027-01-01T02:08:31+00:00",
+      "published_at": "2027-01-01T09:56:03+00:00",
       "sources": [
         {
           "name": "Google Cloud",
@@ -9216,26 +9144,6 @@
       ]
     },
     {
-      "id": "Google Cloud-https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "domain": "cloud.google.com",
-      "category": "Security",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter…",
-      "tags": [
-        "Security & Identity"
-      ],
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Google Cloud",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/"
-        }
-      ]
-    },
-    {
       "id": "Google Cloud-https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
       "title": "What’s new in AI infrastructure and orchestration in December",
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
@@ -9257,6 +9165,26 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+        }
+      ]
+    },
+    {
+      "id": "Google Cloud-https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "domain": "cloud.google.com",
+      "category": "Security",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter…",
+      "tags": [
+        "Security & Identity"
+      ],
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/"
         }
       ]
     },
@@ -9330,6 +9258,26 @@
       ]
     },
     {
+      "id": "Google Cloud-https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "domain": "cloud.google.com",
+      "category": "AI / ML",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a…",
+      "tags": [
+        "AI & Machine Learning"
+      ],
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+        }
+      ]
+    },
+    {
       "id": "Google Cloud-https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "title": "What’s new with Google Cloud",
       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
@@ -9347,26 +9295,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
-        }
-      ]
-    },
-    {
-      "id": "Google Cloud-https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "domain": "cloud.google.com",
-      "category": "AI / ML",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a…",
-      "tags": [
-        "AI & Machine Learning"
-      ],
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Google Cloud",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
         }
       ]
     },
@@ -11540,6 +11468,24 @@
       ]
     },
     {
+      "id": "Brendan Gregg-http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "title": "Performance Prompts",
+      "url": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "domain": "brendangregg.com",
+      "category": "Systems",
+      "summary": "We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of…",
+      "tags": [],
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Brendan Gregg",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+        }
+      ]
+    },
+    {
       "id": "Drew DeVault-https://drewdevault.com/blog/Sneakernet-at-40c3/",
       "title": "Sneakernet at 40c3",
       "url": "https://drewdevault.com/blog/Sneakernet-at-40c3/",
@@ -11733,6 +11679,27 @@
       ]
     },
     {
+      "id": "ServeTheHome-https://www.servethehome.com/?p=108491",
+      "title": "STH Q4 2026 Letter from the Editor Everything is Different",
+      "url": "https://www.servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different/",
+      "domain": "servethehome.com",
+      "category": "Hardware",
+      "summary": "In our STH Q4 2026 Letter from the Editor we go into all that has happend in Q3 from the changing industry, to the behind-the-scenes The post STH Q4 2026 Letter from the Editor Everything is Different appeared first on ServeTheHome .",
+      "tags": [
+        "News",
+        "STH"
+      ],
+      "published_at": "2027-01-01T03:58:25+00:00",
+      "sources": [
+        {
+          "name": "ServeTheHome",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different/"
+        }
+      ]
+    },
+    {
       "id": "d9b8e0db10108d48",
       "title": "Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review",
       "url": "https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/",
@@ -11837,27 +11804,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/"
-        }
-      ]
-    },
-    {
-      "id": "ServeTheHome-https://www.servethehome.com/?p=108470",
-      "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
-      "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
-      "domain": "servethehome.com",
-      "category": "Hardware",
-      "summary": "Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox The post STH Weekly Newsletters You Want to Subscribe in Q4 2026 appeared first on ServeTheHome .",
-      "tags": [
-        "News",
-        "STH"
-      ],
-      "published_at": "2026-12-26T04:17:51+00:00",
-      "sources": [
-        {
-          "name": "ServeTheHome",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/"
         }
       ]
     },
@@ -12204,6 +12150,76 @@
       ]
     },
     {
+      "id": "Hackaday-https://hackaday.com/?p=1461740",
+      "title": "Blendy, CAD for Android",
+      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "domain": "hackaday.com",
+      "category": "Hardware",
+      "summary": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more",
+      "tags": [
+        "3D CAD",
+        "3D modelling",
+        "3d Printer hacks",
+        "Android Hacks",
+        "android app"
+      ],
+      "published_at": "2027-01-01T09:00:28+00:00",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/"
+        }
+      ]
+    },
+    {
+      "id": "Hackaday-https://hackaday.com/?p=1461598",
+      "title": "DIY E-Paper Clamshell Typer",
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "domain": "hackaday.com",
+      "category": "Hardware",
+      "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more",
+      "tags": [
+        "Cyberdecks",
+        "cyberdeck",
+        "e-ink typewriter"
+      ],
+      "published_at": "2027-01-01T06:00:44+00:00",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/"
+        }
+      ]
+    },
+    {
+      "id": "Hackaday-https://hackaday.com/?p=1461567",
+      "title": "Nanobots On The Brain",
+      "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
+      "domain": "hackaday.com",
+      "category": "Hardware",
+      "summary": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the …read more",
+      "tags": [
+        "Medical Hacks",
+        "Science",
+        "blood brain barrier",
+        "medicine",
+        "nanotechnology"
+      ],
+      "published_at": "2027-01-01T03:00:27+00:00",
+      "sources": [
+        {
+          "name": "Hackaday",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/"
+        }
+      ]
+    },
+    {
       "id": "Hackaday-https://hackaday.com/?p=1461484",
       "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
       "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
@@ -12304,57 +12320,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/"
-        }
-      ]
-    },
-    {
-      "id": "Hackaday-https://hackaday.com/?p=1461564",
-      "title": "The Morris Worm Source Code Surfaces",
-      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-      "domain": "hackaday.com",
-      "category": "Hardware",
-      "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
-      "tags": [
-        "Retrocomputing",
-        "Reverse Engineering",
-        "Security Hacks",
-        "morris",
-        "morris worm",
-        "worm"
-      ],
-      "published_at": "2026-12-31T09:00:12+00:00",
-      "sources": [
-        {
-          "name": "Hackaday",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/"
-        }
-      ]
-    },
-    {
-      "id": "Hackaday-https://hackaday.com/?p=1461392",
-      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
-      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
-      "domain": "hackaday.com",
-      "category": "Hardware",
-      "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more",
-      "tags": [
-        "1980's",
-        "3.5\" floppy disk",
-        "CDI",
-        "Retrocomputing",
-        "Teardown",
-        "dot",
-        "vintage computer"
-      ],
-      "published_at": "2026-12-31T06:00:55+00:00",
-      "sources": [
-        {
-          "name": "Hackaday",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/"
         }
       ]
     },
@@ -12738,6 +12703,30 @@
       ]
     },
     {
+      "id": "Wccftech-https://wccftech.com/?p=1765618",
+      "title": "Intel Has A Way To Fix Laptop Coil Whine Using Built-In Microphones And Dynamic Voltage Tuning, Without Sacrificing Performance And Adding Up To 30 Minutes Of Battery",
+      "url": "https://wccftech.com/intel-patent-reduce-laptop-coil-whine-dynamic-voltage-control/",
+      "domain": "wccftech.com",
+      "category": "Hardware",
+      "summary": "Coil whine emanating from laptops isn’t necessarily indicative of hardware failure, but it can definitely create panic for users who believe that this noise is something out of the ordinary. To address this problem, Intel has published a…",
+      "tags": [
+        "Featured",
+        "Hardware",
+        "Intel",
+        "News",
+        "laptop"
+      ],
+      "published_at": "2027-01-01T09:19:37+00:00",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://wccftech.com/intel-patent-reduce-laptop-coil-whine-dynamic-voltage-control/"
+        }
+      ]
+    },
+    {
       "id": "Wccftech-https://wccftech.com/?p=1765572",
       "title": "Starfield’s Upcoming Seamless Flight and 3D Planets Mod Takes Ships From Far Orbit to the Surface and Back Without a Single Loading Screen",
       "url": "https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/",
@@ -12905,39 +12894,6 @@
       ]
     },
     {
-      "id": "Wccftech-https://wccftech.com/?p=1765517",
-      "title": "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up",
-      "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/",
-      "domain": "wccftech.com",
-      "category": "AI / ML",
-      "summary": "Despite frontier AI models continuing to smash intelligence benchmarks, a growing number of users are reporting a seemingly contradictory phenomenon: their favorite AI chatbots and coding agents are becoming noticeably less intelligent…",
-      "tags": [
-        "AI",
-        "API",
-        "ChatGPT",
-        "Claude Code",
-        "Codex",
-        "Fable 5.2",
-        "Featured",
-        "GPT-6.3 Astra",
-        "Gemini Neon",
-        "Hardware",
-        "News",
-        "Opus 5.5",
-        "Opus 5.6",
-        "Sticky"
-      ],
-      "published_at": "2026-12-31T12:46:15+00:00",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/"
-        }
-      ]
-    },
-    {
       "id": "Wccftech-https://wccftech.com/?p=1765489",
       "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
       "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
@@ -13001,42 +12957,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review/"
-        }
-      ]
-    },
-    {
-      "id": "Wccftech-https://wccftech.com/?p=1765487",
-      "title": "NVIDIA DLSS 5 on Your Entire Windows Desktop: NeuralScreen 3.0 Brings Improved Neural Rendering and Up to 6X Frame Generation",
-      "url": "https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation/",
-      "domain": "wccftech.com",
-      "category": "Hardware",
-      "summary": "While NVIDIA's DLSS 5 Neural Rendering technology was designed primarily for integration into individual PC games, an ambitious community project called NeuralScreen takes a considerably different approach, allowing users to apply the…",
-      "tags": [
-        "AI",
-        "DLSS 4.5 Frame Generation",
-        "DLSS 5",
-        "Featured",
-        "GPUs",
-        "GeForce RTX 5070 Ti",
-        "Github",
-        "Hardware",
-        "NVIDIA GeForce",
-        "NVIDIA GeForce RTX 50",
-        "Neural Rendering",
-        "NeuralScreen",
-        "News",
-        "Nvidia",
-        "RTX 50 Series",
-        "Resident Evil Requiem",
-        "Sticky"
-      ],
-      "published_at": "2026-12-31T12:01:01+00:00",
-      "sources": [
-        {
-          "name": "Wccftech",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation/"
         }
       ]
     },
@@ -13403,7 +13323,7 @@
       ]
     },
     {
-      "id": "BleepingComputer-https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "id": "fda45ee4e98273a6",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "domain": "bleepingcomputer.com",
@@ -13419,11 +13339,17 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        },
+        {
+          "name": "The Hacker News",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
         }
       ]
     },
     {
-      "id": "929e3b691d03e902",
+      "id": "9de5cd9c962b4a06",
       "title": "What is a data breach? Costs, causes and how to respond",
       "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
       "domain": "eset.com",
@@ -13440,6 +13366,12 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        },
+        {
+          "name": "The Hacker News",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
         },
         {
           "name": "We Live Security",
@@ -13604,6 +13536,42 @@
       ]
     },
     {
+      "id": "The Hacker News-https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "domain": "thehackernews.com",
+      "category": "Security",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+      "tags": [],
+      "published_at": "2027-01-01T06:54:38+00:00",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ]
+    },
+    {
+      "id": "The Hacker News-https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "domain": "thehackernews.com",
+      "category": "Security",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
+      "tags": [],
+      "published_at": "2027-01-01T05:47:13+00:00",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    },
+    {
       "id": "The Hacker News-https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -13690,78 +13658,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
-        }
-      ]
-    },
-    {
-      "id": "The Hacker News-https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "domain": "thehackernews.com",
-      "category": "Security",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026…",
-      "tags": [],
-      "published_at": "2026-12-30T15:18:58+00:00",
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
-        }
-      ]
-    },
-    {
-      "id": "The Hacker News-https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "domain": "thehackernews.com",
-      "category": "Security",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below…",
-      "tags": [],
-      "published_at": "2026-12-30T15:07:26+00:00",
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
-        }
-      ]
-    },
-    {
-      "id": "The Hacker News-https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "domain": "thehackernews.com",
-      "category": "Security",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware…",
-      "tags": [],
-      "published_at": "2026-12-30T11:42:48+00:00",
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
-        }
-      ]
-    },
-    {
-      "id": "The Hacker News-https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "domain": "thehackernews.com",
-      "category": "Security",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late…",
-      "tags": [],
-      "published_at": "2026-12-30T07:57:59+00:00",
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
         }
       ]
     },
@@ -17239,7 +17135,7 @@
       ]
     },
     {
-      "id": "d078e8d919be11a6",
+      "id": "MIT Tech Review-https://www.technologyreview.com/?p=1152476",
       "title": "How will we know when we’ve found life beyond Earth?",
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "domain": "technologyreview.com",
@@ -17247,26 +17143,16 @@
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone…",
       "tags": [
         "App",
-        "Biodiversity",
-        "Conservation",
-        "DNA",
-        "Life",
         "MIT Technology Review Explains",
         "Space"
       ],
-      "published_at": "2026-12-28T12:00:00+00:00",
+      "published_at": "2026-12-29T10:00:00+00:00",
       "sources": [
         {
           "name": "MIT Tech Review",
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
-        },
-        {
-          "name": "New Scientist",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
         }
       ]
     },
@@ -19356,222 +19242,6 @@
       ]
     },
     {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-03924-0",
-      "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
-      "url": "https://www.nature.com/articles/d41586-026-03924-0",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-03924-0"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/s41586-026-11569-2",
-      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "url": "https://www.nature.com/articles/s41586-026-11569-2",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/s41586-026-11569-2"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/s41586-026-11564-7",
-      "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-      "url": "https://www.nature.com/articles/s41586-026-11564-7",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/s41586-026-11564-7"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-03609-8",
-      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-      "url": "https://www.nature.com/articles/d41586-026-03609-8",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously…",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-03609-8"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-03946-8",
-      "title": "Robotic telesurgery brings surgical expertise across continents",
-      "url": "https://www.nature.com/articles/d41586-026-03946-8",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the…",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-03946-8"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-04093-w",
-      "title": "Improving our historical record",
-      "url": "https://www.nature.com/articles/d41586-026-04093-w",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-04093-w"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-04180-y",
-      "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-      "url": "https://www.nature.com/articles/d41586-026-04180-y",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-04180-y"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-04157-x",
-      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-      "url": "https://www.nature.com/articles/d41586-026-04157-x",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-04157-x"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-03871-w",
-      "title": "AI can use smartwatch signals to detect high blood pressure",
-      "url": "https://www.nature.com/articles/d41586-026-03871-w",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during…",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-03871-w"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-04105-9",
-      "title": "PubPeer to pay moderators as numbers of comments climb",
-      "url": "https://www.nature.com/articles/d41586-026-04105-9",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-04105-9"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-04096-7",
-      "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-      "url": "https://www.nature.com/articles/d41586-026-04096-7",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-04096-7"
-        }
-      ]
-    },
-    {
-      "id": "Nature News-https://www.nature.com/articles/d41586-026-03957-5",
-      "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
-      "url": "https://www.nature.com/articles/d41586-026-03957-5",
-      "domain": "nature.com",
-      "category": "Science",
-      "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.",
-      "tags": [],
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nature News",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.nature.com/articles/d41586-026-03957-5"
-        }
-      ]
-    },
-    {
       "id": "Phys.org-news717836121",
       "title": "Turning plants into efficient biofactories",
       "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
@@ -19772,6 +19442,86 @@
       ]
     },
     {
+      "id": "New Scientist-https://www.newscientist.com/article/2605180-auto-draft/",
+      "title": "Read an extract from Stories of Your Life and Others by Ted Chiang",
+      "url": "https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "domain": "newscientist.com",
+      "category": "Science",
+      "summary": "This is an extract from the sci-fi story Understand, taken from Ted Chiang's short story collection Stories of Your Life and Others, the January read for the New Scientist Book Club",
+      "tags": [
+        "Books",
+        "Mind",
+        "Neuroscience",
+        "New Scientist Book Club",
+        "Science fiction"
+      ],
+      "published_at": "2027-01-01T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "New Scientist",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ]
+    },
+    {
+      "id": "9a9eede65a9a80c8",
+      "title": "Book Club: Read The Disordered Cosmos, by Chanda Prescod-Weinstein, with Scientific American",
+      "url": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/",
+      "domain": "scientificamerican.com",
+      "category": "Science",
+      "summary": "The December read for the New Scientist Book Club, Kit Chapman’s history of chemistry The Age of Alchemy, was a resounding success with members, says Alison Flood",
+      "tags": [
+        "Books",
+        "Chemistry",
+        "Comment",
+        "New Scientist Book Club"
+      ],
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "New Scientist",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        },
+        {
+          "name": "Scientific American",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/"
+        }
+      ]
+    },
+    {
+      "id": "c17a68842a32be70",
+      "title": "Was math’s ‘grand unified theory’ just solved by AI?",
+      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+      "domain": "scientificamerican.com",
+      "category": "AI / ML",
+      "summary": "An anonymous post on GitHub claims to prove a central pillar of the Langlands programme, a mooted bridge between disparate fields of mathematics. If verified, it would be a transformative breakthrough",
+      "tags": [
+        "AI",
+        "Mathematics"
+      ],
+      "published_at": "2026-12-29T15:15:00+00:00",
+      "sources": [
+        {
+          "name": "New Scientist",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        },
+        {
+          "name": "Scientific American",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        }
+      ]
+    },
+    {
       "id": "New Scientist-https://www.newscientist.com/article/2605544-auto-draft/",
       "title": "The best new science-fiction books of January 2027",
       "url": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -19939,25 +19689,44 @@
       ]
     },
     {
-      "id": "New Scientist-https://www.newscientist.com/article/2603860-auto-draft/",
-      "title": "Intercepting cancer allows us to stop the disease before it even starts",
-      "url": "https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "domain": "newscientist.com",
+      "id": "ScienceAlert-https://www.sciencealert.com/?p=235104",
+      "title": "Astronomers Propose That We Live in a 'Popcorn Universe'",
+      "url": "https://www.sciencealert.com/astronomers-propose-that-we-live-in-a-popcorn-universe",
+      "domain": "sciencealert.com",
       "category": "Science",
-      "summary": "We are starting to use less aggressive, preventative cancer treatments to target people most at risk of some breast, pancreatic and blood cancers before disease even takes hold",
+      "summary": "The Universe's history is literally poppin'. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
       "tags": [
-        "Blood",
-        "Cancer",
-        "Health",
-        "vaccine"
+        "MSFT Content",
+        "Space"
       ],
-      "published_at": "2026-12-29T10:30:00+00:00",
+      "published_at": "2027-01-01T09:00:00+00:00",
       "sources": [
         {
-          "name": "New Scientist",
+          "name": "ScienceAlert",
           "score": 0,
           "comments": 0,
-          "thread_url": "https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+          "thread_url": "https://www.sciencealert.com/astronomers-propose-that-we-live-in-a-popcorn-universe"
+        }
+      ]
+    },
+    {
+      "id": "ScienceAlert-https://www.sciencealert.com/?p=235179",
+      "title": "A Distinct New Type of Diabetes Has Officially Been Recognized in The US",
+      "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+      "domain": "sciencealert.com",
+      "category": "Science",
+      "summary": "Introducing type 5. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "tags": [
+        "Health",
+        "MSFT Content"
+      ],
+      "published_at": "2027-01-01T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us"
         }
       ]
     },
@@ -20126,48 +19895,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak"
-        }
-      ]
-    },
-    {
-      "id": "ScienceAlert-https://www.sciencealert.com/?p=235103",
-      "title": "Brain Scans Suggest Children With ADHD Actually Fall Into 2 Opposite Neurological Profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "domain": "sciencealert.com",
-      "category": "Science",
-      "summary": "This could have a huge impact on treatment. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "tags": [
-        "Health",
-        "MSFT Content"
-      ],
-      "published_at": "2026-12-30T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles"
-        }
-      ]
-    },
-    {
-      "id": "ScienceAlert-https://www.sciencealert.com/?p=235102",
-      "title": "China Just Rolled Out a CT Scanner That Cuts Radiation by Up to 90%",
-      "url": "https://www.sciencealert.com/new-chinese-ct-scanner-that-cuts-radiation-by-up-to-90-is-on-its-way-to-hospitals",
-      "domain": "sciencealert.com",
-      "category": "Science",
-      "summary": "A safer option. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "tags": [
-        "Health",
-        "MSFT Content"
-      ],
-      "published_at": "2026-12-30T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.sciencealert.com/new-chinese-ct-scanner-that-cuts-radiation-by-up-to-90-is-on-its-way-to-hospitals"
         }
       ]
     },
@@ -20503,6 +20230,27 @@
       ]
     },
     {
+      "id": "Live Science-4MnfdAox3qCUshB3tUfpk9",
+      "title": "Spontaneous thought may rest on special 'ripples' of brain activity — but scientists worry that social media undermines them",
+      "url": "https://www.livescience.com/health/neuroscience/spontaneous-thought-may-rest-on-special-ripples-of-brain-activity-but-scientists-worry-that-social-media-undermines-them",
+      "domain": "livescience.com",
+      "category": "Science",
+      "summary": "Brain activity patterns known as \"sharp wave ripples\" may be key for generating spontaneous thoughts, and researchers worry that excessive media consumption messes with those ripples.",
+      "tags": [
+        "Health",
+        "Neuroscience"
+      ],
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Live Science",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.livescience.com/health/neuroscience/spontaneous-thought-may-rest-on-special-ripples-of-brain-activity-but-scientists-worry-that-social-media-undermines-them"
+        }
+      ]
+    },
+    {
       "id": "Live Science-5966QBwKAgCfnkS8fh5KkN",
       "title": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'",
       "url": "https://www.livescience.com/archaeology/human-evolution/10-wild-things-we-learned-about-our-human-ancestors-in-2026-from-a-new-face-for-denisovans-to-the-fact-were-part-ghost",
@@ -20651,6 +20399,24 @@
       ]
     },
     {
+      "id": "Scientific American-https://www.scientificamerican.com/article/these-are-the-science-backed-new-years-resolutions-that-actually-pay-off/",
+      "title": "These are the science-backed New Year’s resolutions that actually pay off",
+      "url": "https://www.scientificamerican.com/article/these-are-the-science-backed-new-years-resolutions-that-actually-pay-off/",
+      "domain": "scientificamerican.com",
+      "category": "Science",
+      "summary": "“The calendar doesn’t train your brain. Repetition does”",
+      "tags": [],
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Scientific American",
+          "score": 0,
+          "comments": 0,
+          "thread_url": "https://www.scientificamerican.com/article/these-are-the-science-backed-new-years-resolutions-that-actually-pay-off/"
+        }
+      ]
+    },
+    {
       "id": "Scientific American-https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
       "title": "Brain waves could be the key to understanding consciousness",
       "url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
@@ -20795,24 +20561,6 @@
       ]
     },
     {
-      "id": "Scientific American-https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/",
-      "title": "Book Club: Read The Disordered Cosmos, by Chanda Prescod-Weinstein, with Scientific American",
-      "url": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/",
-      "domain": "scientificamerican.com",
-      "category": "Science",
-      "summary": "In January join our SciAm staff Book Club and participate in the discussion",
-      "tags": [],
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Scientific American",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/"
-        }
-      ]
-    },
-    {
       "id": "Scientific American-https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
       "title": "Being around other people makes your body more efficient",
       "url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
@@ -20827,24 +20575,6 @@
           "score": 0,
           "comments": 0,
           "thread_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
-        }
-      ]
-    },
-    {
-      "id": "Scientific American-https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
-      "title": "A telescope that films the sky just kick-started a new era of astronomy",
-      "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
-      "domain": "scientificamerican.com",
-      "category": "Science",
-      "summary": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
-      "tags": [],
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Scientific American",
-          "score": 0,
-          "comments": 0,
-          "thread_url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/"
         }
       ]
     },
